@@ -13,7 +13,7 @@
 | ![Дневной · основной](predator-watch.png) | ![AOD](predator-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-28T21:08:04.652Z
+- **Опубликовано:** 2026-11-28T21:09:03.704Z
 - **Установочный пакет:** [predator.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/predator/predator.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/predator/predator.zpk`
 
