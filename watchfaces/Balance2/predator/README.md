@@ -12,14 +12,8 @@
 | :--: | :--: |
 | ![Дневной · основной](predator-watch.png) | ![AOD](predator-aod.png) |
 
-## Зоны нажатия
-
-Номера на циферблате соответствуют списку справа: там указано, что открывается по нажатию.
-
-![Зоны нажатия](predator-tap-zones.png)
-
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-28T17:47:05.651Z
+- **Опубликовано:** 2026-11-28T21:08:04.652Z
 - **Установочный пакет:** [predator.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/predator/predator.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/predator/predator.zpk`
 
@@ -38,7 +32,6 @@
 - `predator-aod.png` — превью AOD в полном качестве
 - `predator-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `predator-watch-qr.png` — мокап часов с циферблатом и QR-кодом
-- `predator-tap-zones.png` — карта зон нажатия: что открывается по тапу
 - `predator-watch.gif` — анимированное превью циферблата (GIF)
 - `predator.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
