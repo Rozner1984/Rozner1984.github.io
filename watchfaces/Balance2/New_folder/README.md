@@ -11,7 +11,7 @@
 | ![Дневной · основной](New_folder-watch.png) | ![AOD](New_folder-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-29T15:42:58.120Z
+- **Опубликовано:** 2026-11-29T15:47:53.712Z
 - **Установочный пакет:** [New_folder.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/New_folder/New_folder.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/New_folder/New_folder.zpk`
 
