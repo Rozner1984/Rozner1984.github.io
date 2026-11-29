@@ -5,39 +5,39 @@
   "name": "New folder",
   "slug": "New_folder",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T15:42:58.120Z",
+  "publishedAt": "2026-11-29T15:47:53.712Z",
   "files": {
     "New_folder.zpk": {
-      "sha256": "8518d7a2eb3de4a0afb1e07b8f611d9e575cb24398066f9c4b8f02245ef6a9d8",
-      "size": 79062
+      "sha256": "3fda0c1ff41c6cbddb9c1f8e980812310f5ad9d9a5554b58beeb6a6aa9e922a8",
+      "size": 79120
     },
     "device.zip": {
-      "sha256": "1d96b46c8e684312167f01d63d62a260c6102b99c2556138431f150463d31156",
-      "size": 141347
+      "sha256": "44e881ebd4bc06bfe42b4adf5babc703c12e1874f0bede5e09c88a68a6a2eab2",
+      "size": 141527
     },
     "project.zip": {
-      "sha256": "e6b3527953664369ef8f5c4dc724c4287721febdae042c3d84a20ad2703842c9",
-      "size": 751594
+      "sha256": "9a970479f1e80940ec2bc62206dc05c88e4de355afd1718c336849934bd33b5c",
+      "size": 756430
     },
     "New_folder.watchface.json": {
-      "sha256": "f30667875833bc78f6fe962e949db8273ddeed71f9d6aa2db528d75057c2963c",
-      "size": 305131
+      "sha256": "08aa3777e2e212eb11d8423813e2b48e06544576d3a60eb083ed269b6351a1be",
+      "size": 306795
     },
     "New_folder-watch.png": {
-      "sha256": "586d3b3feea2bc3cb009698b2dfdc30a4287ae82231a8baf758cb396b8c36f0b",
-      "size": 435289
+      "sha256": "c5ecaa908a8ae3524054c91b4333f9a8137779147528aa945d4cb3ed3b966130",
+      "size": 436641
     },
     "New_folder-watch-200.png": {
-      "sha256": "18fd811ddb7358afd75369501833155e1d9784164ec155321f7c0a2c34191402",
-      "size": 44482
+      "sha256": "e8f319e14638e8f6d731230a2c3bc0b1154e4d7772e83896d455bf00219e8788",
+      "size": 44950
     },
     "New_folder-aod.png": {
       "sha256": "3a1137371dfb0b8789e038aac0c3784bf427cdcb794dbfe5687327104fb6baef",
       "size": 248325
     },
     "New_folder-watch-qr.png": {
-      "sha256": "4e596633e76c501b7f2415b782c5e83088a28090f0bdc4abd6359f97d80aa3b4",
-      "size": 1476121
+      "sha256": "f91561b28ec741fe73859d10e48210e23cc2d5d46ead663ca4f68da3e043e40b",
+      "size": 1479442
     }
   }
 }
