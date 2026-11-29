@@ -5,39 +5,39 @@
   "name": "predator",
   "slug": "predator",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T11:58:50.839Z",
+  "publishedAt": "2026-11-29T11:59:46.115Z",
   "files": {
     "predator.zpk": {
-      "sha256": "8b5f8a45884585024e62c1348d5a8ddaba4a1db4ce518e6673026516e44a2c24",
-      "size": 27665
+      "sha256": "41511b291f402526f70ee4c68ae6be38f499def9a7e0eef3561efeed45301169",
+      "size": 27369
     },
     "device.zip": {
-      "sha256": "a0f0eab323cf8515400624b4a8c26cdf62b1fa1c0b91257e011343646b84f681",
-      "size": 49105
+      "sha256": "79f5fb2b3f5b2cd1950cee3d1259ae4196a06a84f396f09fdfae00e373b16698",
+      "size": 48793
     },
     "project.zip": {
-      "sha256": "de9e62efb9d43b145bd8e81edf437dc5d22ed18a4a146b823bd882dace3ae642",
-      "size": 208753
+      "sha256": "55ef15d1ccafdceb440f5d36f1a59066ed8e8c533c5d6cf6850836e518b581e4",
+      "size": 207641
     },
     "predator.watchface.json": {
-      "sha256": "1c6576b51e2824b515352af76db1df6f82bef900d8f57caf391c7308c0148b14",
+      "sha256": "d00007385414daf515759d68a4cec8d08305f554a80c7ec1f16a0274b3ab0bf6",
       "size": 528865
     },
     "predator-watch.png": {
-      "sha256": "4330ef3d3fb86b1391835391f4cad7068d4ce8490f293c66e09ef00b93f8282e",
-      "size": 271630
+      "sha256": "b7e136e70618b3b594e4dc41c98aec75829aafb1137ce5dd1a0c5b9104e17083",
+      "size": 344877
     },
     "predator-watch-200.png": {
-      "sha256": "56db84064fc4ac926dbc46bc471b21f14611831cb88bb600b3ac3a3ebaae454e",
-      "size": 30072
+      "sha256": "d8b71c354566ecfd42e474a1861e85cd53ef4b48c3695686242520322b5b025a",
+      "size": 30972
     },
     "predator-aod.png": {
-      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
-      "size": 233065
+      "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
+      "size": 293274
     },
     "predator-watch-qr.png": {
-      "sha256": "a05d9ca5397b43dc26c29e8fd1bf99c399d83d24df36f7eb83e6ea6501563ac1",
-      "size": 1222198
+      "sha256": "7bcea387a59ea6a119bdae5e3daca36e9253f1d1b8d41e8233eba65124aa4617",
+      "size": 1181841
     }
   }
 }
