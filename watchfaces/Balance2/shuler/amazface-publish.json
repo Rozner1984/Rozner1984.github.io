@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "2788761",
+  "name": "шулер",
+  "slug": "shuler",
+  "version": "1.0.0",
+  "publishedAt": "2026-11-29T17:10:13.742Z",
+  "files": {
+    "shuler.zpk": {
+      "sha256": "1c954fc9049e4be10f94ce0dcace3d2469ff1400a9f139ac54b43f101152f1a0",
+      "size": 77040
+    },
+    "device.zip": {
+      "sha256": "f46c67ea579f72ac64d7963cc82f13eb2cd4a3d7711dc44ddf14a4f69d86495d",
+      "size": 96065
+    },
+    "project.zip": {
+      "sha256": "053280e0e4e38a7534b5126b6b4dbdbabfaa4df39f1a6f6ce8dc6bf27f0f5ab5",
+      "size": 384802
+    },
+    "shuler.watchface.json": {
+      "sha256": "280769edc294406b4da13f8cec2c56cf58371316be1584a86dbab29566ae1327",
+      "size": 340987
+    },
+    "shuler-watch.png": {
+      "sha256": "f81c33c8843cd0045557d6647a48ae655dfa39cc349725b22a8dd21b93e82254",
+      "size": 487444
+    },
+    "shuler-watch-200.png": {
+      "sha256": "3c1d0f09bf69c1b0b402169d4d14ecc73d2d8a83368b300cc5cb90ec7ef44437",
+      "size": 47877
+    },
+    "shuler-aod.png": {
+      "sha256": "8b96c2e4996e678cddaa1145b262a8ae4cdd06eb49eb567073809215a598552e",
+      "size": 260229
+    },
+    "shuler-watch-qr.png": {
+      "sha256": "ab01fae43eb4f5699535c23be0f2deaa885b18ad93615b68fc8c9b27c526393a",
+      "size": 1539732
+    }
+  }
+}
