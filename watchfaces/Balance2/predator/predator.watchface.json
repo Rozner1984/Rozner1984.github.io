@@ -150,7 +150,7 @@
       "w": 30,
       "h": 160,
       "props": {
-        "start_mode": "WAKE_RAISE",
+        "start_mode": "LOAD",
         "play_on_load": true,
         "every_sec": 1,
         "idle": "FIRST",
@@ -613,7 +613,7 @@
           "w": 30,
           "h": 160,
           "props": {
-            "start_mode": "WAKE_RAISE",
+            "start_mode": "LOAD",
             "play_on_load": true,
             "every_sec": 1,
             "idle": "FIRST",
