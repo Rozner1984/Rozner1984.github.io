@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "2317212",
+  "name": "certina sport 2",
+  "slug": "certina_sport_2",
+  "version": "1.0.0",
+  "publishedAt": "2026-11-29T15:56:48.322Z",
+  "files": {
+    "certina_sport_2.zpk": {
+      "sha256": "d219ddefa267a50ba274f9784c8490fbbb78e6797c385ba7840bcd1b119abb9e",
+      "size": 57552
+    },
+    "device.zip": {
+      "sha256": "49d525e0863335dbea8f6e0a5bdd606e1764e374a9574a2e25c67909a006c1de",
+      "size": 77547
+    },
+    "project.zip": {
+      "sha256": "5a7bab6655d79cbd2cb71ac3fb2c3804e0677743271d2292bdc53ab45f2fbf23",
+      "size": 294077
+    },
+    "certina_sport_2.watchface.json": {
+      "sha256": "2b25c8514bad054ab074017224059c8dbba93c3a3a16684375fe7c110252b347",
+      "size": 199111
+    },
+    "certina_sport_2-watch.png": {
+      "sha256": "926cad629b9f0b58fdadf5de4171599ebb64d0120dabafdf6863b89934e854f5",
+      "size": 436788
+    },
+    "certina_sport_2-watch-200.png": {
+      "sha256": "edb286cd2628ad99ee4455c532be26e4b598afb684249242468bd3fe55015e51",
+      "size": 44968
+    },
+    "certina_sport_2-aod.png": {
+      "sha256": "3a1137371dfb0b8789e038aac0c3784bf427cdcb794dbfe5687327104fb6baef",
+      "size": 248325
+    },
+    "certina_sport_2-tap-zones.png": {
+      "sha256": "ccc57dcdfc785edb61c8450a7abef9ba6ab3a809ee45e5cc3140561a1eae70b7",
+      "size": 1016057
+    },
+    "certina_sport_2-watch-qr.png": {
+      "sha256": "4b81ce8abb0d48865eb11d9dbf00fec21ee1a5774237f4c8f554d1a2e94f577c",
+      "size": 1494544
+    }
+  }
+}
