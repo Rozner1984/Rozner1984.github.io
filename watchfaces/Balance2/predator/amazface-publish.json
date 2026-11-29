@@ -5,23 +5,23 @@
   "name": "predator",
   "slug": "predator",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T12:13:48.424Z",
+  "publishedAt": "2026-11-29T12:15:01.183Z",
   "files": {
     "predator.zpk": {
-      "sha256": "bfe0b9b11eba21b983f8607b51c5726581790638e184a827a55a632722313cb7",
-      "size": 34739
+      "sha256": "ab8d5ed898a59be0f39d8b93857f2204252d217ed582651c59feaceb10199c6f",
+      "size": 34769
     },
     "device.zip": {
-      "sha256": "1bca6d6d5b48995ada3fcd34f7ccb1007bd8efab4a34d8c624f83bdf88554334",
-      "size": 74898
+      "sha256": "1f1b03c45c13a0c8991b386d6602accbcf64fcc00bd94e5cd169a90019002688",
+      "size": 74975
     },
     "project.zip": {
-      "sha256": "cf0e045ec342e6ec5799b236f0ce6c392d6f92c9957608bd4a1c14451414a4dc",
-      "size": 246463
+      "sha256": "4ad47cf474084ef26adf2f0066d546b60b860ed34d928a58713cab50ce89516f",
+      "size": 246499
     },
     "predator.watchface.json": {
-      "sha256": "e49608d1096e39549fbab30a0f8c83386e273904a3290e8d179acfd40e72cde1",
-      "size": 396434
+      "sha256": "091b79c07ec07aeb8f6a4165fa4fb6c419eaf8cef5f2ca3a7d6c5d208fb640fa",
+      "size": 396426
     },
     "predator-watch.png": {
       "sha256": "04e0af057156f46c7fb67d09b18c5c9ecfe4b9789b050c91926776ee21fc78bd",
