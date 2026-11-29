@@ -5,39 +5,39 @@
   "name": "predator",
   "slug": "predator",
   "version": "1.0.0",
-  "publishedAt": "2026-11-29T09:42:39.591Z",
+  "publishedAt": "2026-11-29T09:52:51.919Z",
   "files": {
     "predator.zpk": {
-      "sha256": "568c323b3777450b5a698eff9115b0219afa36e5447b99da09893a84e9ee52a6",
-      "size": 52102
+      "sha256": "10d419bb90d329bb49a9d2cccd3123da68fcdf724ea99fccf6211cc12fed0885",
+      "size": 33041
     },
     "device.zip": {
-      "sha256": "211cfc24500cf6f4a0686fc29ff17d1c9c0435021bc34a29f5f5ccb01a13f8ce",
-      "size": 114980
+      "sha256": "91565dd22b1b15918a3f6759d2831a94580218388b8e3ee23bcbd60d6cd120d3",
+      "size": 53885
     },
     "project.zip": {
-      "sha256": "a2dea422a07776bbe2d548c2f4250461e8c18669d417780929e7fa2040b52ea4",
-      "size": 381658
+      "sha256": "2208ea39a7f67ec42ac99dbeba5d719fbee57bf81c3996a8688bc47fe03ec380",
+      "size": 220975
     },
     "predator.watchface.json": {
-      "sha256": "fc53a1cef9cfaccb7c54f715add9decc004ce849ffaf06184d91a46ce6744416",
-      "size": 520450
+      "sha256": "7ec6a267ec2c2fbad69376a9b9d036c9ddd7a8ef73451e4f37fd7456b92eb9cc",
+      "size": 511895
     },
     "predator-watch.png": {
-      "sha256": "3bf9221f185fde9b388d9a7f646b84d6d7ddbc135d50f0c1dea7f51313542c97",
-      "size": 354519
+      "sha256": "e968479f4fa7d15c08aa5fd0ab9308a9721090cfe54d95dba95cc83d43ef18ca",
+      "size": 343319
     },
     "predator-watch-200.png": {
-      "sha256": "c5bcbe25a26870a00e20aed0c7b615d01f526e20ce61dc6098a21f8f92977f7c",
-      "size": 31992
+      "sha256": "9daba8f0e9b3d3afb7915745016767f0b94736690427cc035ed65080b761704a",
+      "size": 30909
     },
     "predator-aod.png": {
       "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
       "size": 293274
     },
     "predator-watch-qr.png": {
-      "sha256": "784ae1b603effa4b6788df87593d0098d3d21a8ed430945f5ca0c40061a53a32",
-      "size": 1193958
+      "sha256": "201266b7e2e32c3a3a7aa83924bfea5e6e41be3ace27b90a351a29af1110aacb",
+      "size": 1180340
     }
   }
 }
