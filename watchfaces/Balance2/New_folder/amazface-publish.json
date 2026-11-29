@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "2317212",
+  "name": "New folder",
+  "slug": "New_folder",
+  "version": "1.0.0",
+  "publishedAt": "2026-11-29T14:36:11.707Z",
+  "files": {
+    "New_folder.zpk": {
+      "sha256": "85da87e3004dcd92f72e2243e04db14863ca43687083e2d264f8b312d9ad03d3",
+      "size": 109700
+    },
+    "device.zip": {
+      "sha256": "de86ac45e4d97ec8e909567fd153c502736321db88ed3d91a255fe64e606b7d7",
+      "size": 141274
+    },
+    "project.zip": {
+      "sha256": "2e6f0de6631230148dea9c94cc40d4fb968d3b70529499c3263bc3986128d031",
+      "size": 656908
+    },
+    "New_folder.watchface.json": {
+      "sha256": "e2c69afa0ff77ae36805ce4f529c031df1931c8275d6776383292d5a22d05ed8",
+      "size": 12145198
+    },
+    "New_folder-watch.png": {
+      "sha256": "18bd78fa14cdb48cdf70b83f13e8ef1ea03a8d64920a4eb49883a7be15afca49",
+      "size": 538789
+    },
+    "New_folder-watch-200.png": {
+      "sha256": "8e4c9cd331539911b4aa4a350d3593510a6d1830a3a3b363939a87be4fd898db",
+      "size": 38143
+    },
+    "New_folder-aod.png": {
+      "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
+      "size": 293274
+    },
+    "New_folder-watch-qr.png": {
+      "sha256": "078180314306d45f39312166a9eac847e33b7ea5624e82ec90b4265aa7b2a4a9",
+      "size": 1376912
+    }
+  }
+}
