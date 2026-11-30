@@ -17,7 +17,7 @@
 ![Зоны нажатия](Certina_sport_3-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-11-30T08:01:37.370Z
+- **Опубликовано:** 2026-11-30T08:19:02.951Z
 - **Установочный пакет:** [Certina_sport_3.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Certina_sport_3/Certina_sport_3.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Certina_sport_3/Certina_sport_3.zpk`
 
