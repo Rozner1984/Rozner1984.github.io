@@ -5,39 +5,39 @@
   "name": "PREDATOR",
   "slug": "PREDATOR",
   "version": "1.0.0",
-  "publishedAt": "2026-12-03T15:23:55.852Z",
+  "publishedAt": "2026-12-03T15:36:52.340Z",
   "files": {
     "PREDATOR.zpk": {
-      "sha256": "a782636053ed64325be56a28a76b13597787aa62c79b825858c313b5ba708391",
-      "size": 443950
+      "sha256": "d97dabc9d2cc56101b441deceadf243231626c448e856bd81a58108342eb46b5",
+      "size": 417480
     },
     "device.zip": {
-      "sha256": "2b2742c12782480e4396dafb66268ad92a99a26405566d78582270ae8d108d1f",
-      "size": 526609
+      "sha256": "fb90b22ee1d244b00165b948df40df4d690cb4c1d56c16a004d0a39aca9e8d08",
+      "size": 501403
     },
     "project.zip": {
-      "sha256": "d3998a7842666fc1a10f5d6426de78b27362681f38ce91345b1948b29571c2d4",
-      "size": 2245234
+      "sha256": "b93342803bfbda300ca09764053379d2260f2204eb051e260795a637cd0084b3",
+      "size": 2174415
     },
     "PREDATOR.watchface.json": {
-      "sha256": "5170784410f4ecfcc847a38a1942bd87089f2470ec692833b616267c81dc89d6",
-      "size": 2442643
+      "sha256": "bd442ceac45f4fc4ad4c6e35ea1df75302ecdd83b070e5d4546201539af7db08",
+      "size": 2447682
     },
     "PREDATOR-watch.png": {
-      "sha256": "6086e1486ab280a49c330b9cae5a3f1649aa1af9ff970cfe5a3c28e12aca4c1e",
-      "size": 744963
+      "sha256": "189999c7506f29ed7db88aa2d5a30fe9d24b1269a7f7abff07ad789c8fe6321c",
+      "size": 695908
     },
     "PREDATOR-watch-200.png": {
-      "sha256": "d6f911dbedffdacd671f92c291af78921f27bba68a5a872818d3997d0cdace47",
-      "size": 60113
+      "sha256": "f1f231c23e3dabc7ebfa2bf61a85875086d80127d75913bc3c5fcafa16336ac8",
+      "size": 58472
     },
     "PREDATOR-aod.png": {
       "sha256": "b3e1f2bca9967ec757aa9a3b1a298c2ef79f5381e97b0206c8d9759d82ec9db2",
       "size": 423019
     },
     "PREDATOR-watch-qr.png": {
-      "sha256": "bdc0b44954b3f733b7924896c3f8a1b71ddea05b7caefacb610823f2a4cdc4a9",
-      "size": 1912119
+      "sha256": "4ea88225039248d8c3e216a7d8a070c9ad36b0f83e733b54db2be58d011df01f",
+      "size": 1835502
     }
   }
 }
