@@ -10,8 +10,14 @@
 | :--: | :--: |
 | ![Дневной · основной](kach-watch.png) | ![AOD](kach-aod.png) |
 
+## Зоны нажатия
+
+Номера на циферблате соответствуют списку справа: там указано, что открывается по нажатию.
+
+![Зоны нажатия](kach-tap-zones.png)
+
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-03T18:03:37.447Z
+- **Опубликовано:** 2026-12-03T18:23:22.955Z
 - **Установочный пакет:** [kach.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/kach/kach.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/kach/kach.zpk`
 
@@ -30,5 +36,6 @@
 - `kach-aod.png` — превью AOD в полном качестве
 - `kach-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `kach-watch-qr.png` — мокап часов с циферблатом и QR-кодом
+- `kach-tap-zones.png` — карта зон нажатия: что открывается по тапу
 - `kach.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
