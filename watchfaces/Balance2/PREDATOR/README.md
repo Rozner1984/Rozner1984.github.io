@@ -11,7 +11,7 @@
 | ![Дневной · основной](PREDATOR-watch.png) | ![AOD](PREDATOR-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-03T15:23:55.852Z
+- **Опубликовано:** 2026-12-03T15:36:52.340Z
 - **Установочный пакет:** [PREDATOR.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/PREDATOR/PREDATOR.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/PREDATOR/PREDATOR.zpk`
 
