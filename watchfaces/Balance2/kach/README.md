@@ -17,7 +17,7 @@
 ![Зоны нажатия](kach-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-03T18:23:22.955Z
+- **Опубликовано:** 2026-12-03T18:26:51.755Z
 - **Установочный пакет:** [kach.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/kach/kach.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/kach/kach.zpk`
 
