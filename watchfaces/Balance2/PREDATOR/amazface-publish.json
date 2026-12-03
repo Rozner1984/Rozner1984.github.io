@@ -5,39 +5,39 @@
   "name": "PREDATOR",
   "slug": "PREDATOR",
   "version": "1.0.0",
-  "publishedAt": "2026-12-03T15:47:14.693Z",
+  "publishedAt": "2026-12-03T15:51:14.208Z",
   "files": {
     "PREDATOR.zpk": {
-      "sha256": "7ffb75e958163318d69d6ba53d6316f170c3d8f875929fa05c140af50d968e0a",
-      "size": 493130
+      "sha256": "dd6add9eedea35cdf3f59bf792a8e320d57332db6c798bd33e33afc006a1be19",
+      "size": 493519
     },
     "device.zip": {
-      "sha256": "de5bc9a327daff234e4d65ae66f638a37ec31935645218dcc736d74fce80b414",
-      "size": 578359
+      "sha256": "39433c7196c8f190786cef035781900c79fa8b7612cbe2cdb5776bd253b6d1ea",
+      "size": 578742
     },
     "project.zip": {
-      "sha256": "e0159ec36761e4fad91381a0cbc252e4b3914a04dd3908aee1522b2ed8ab4225",
-      "size": 2342097
+      "sha256": "c13000273b0db91c33089270c58efaebbc8f96f482c73189807a01e0da35a190",
+      "size": 2341491
     },
     "PREDATOR.watchface.json": {
-      "sha256": "8b7153b46bc08508e4486ec901530a3d952ac711c5c66c3a63626a877fdb7a7a",
-      "size": 2505367
+      "sha256": "633ca17ccfce8ca73c1eb2733a089dcdbbeed0cb9acc574c86c83abd95e77cc0",
+      "size": 2505271
     },
     "PREDATOR-watch.png": {
-      "sha256": "58621152c457d30dc4df38ccc8895c196663df3fc32fbc651d3827658a216f46",
-      "size": 700125
+      "sha256": "c28dd80047be55cf42213042c261138d18630fe9336fb951d872751eafc9bcd3",
+      "size": 700549
     },
     "PREDATOR-watch-200.png": {
-      "sha256": "2b8e8b81e5257e8d485d073e62cd4c1a5708045b236319aced1cf54a8095a24f",
-      "size": 58674
+      "sha256": "6061e2603bf3a7e54e8a520cf1c216661b5bea363682f09b35661088cc7d6274",
+      "size": 58655
     },
     "PREDATOR-aod.png": {
       "sha256": "b3e1f2bca9967ec757aa9a3b1a298c2ef79f5381e97b0206c8d9759d82ec9db2",
       "size": 423019
     },
     "PREDATOR-watch-qr.png": {
-      "sha256": "62ce2a2f67c78ff46644a0c8e36950205fd97e6f84aa640ee59a0f43df6f1112",
-      "size": 1841802
+      "sha256": "d9291d66220dddf313c01bacf17308d8dd93690770441fd77e0076d43636d798",
+      "size": 1841988
     }
   }
 }
