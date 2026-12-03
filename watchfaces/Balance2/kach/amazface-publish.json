@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "1997809",
+  "name": "кач",
+  "slug": "kach",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-03T18:03:37.447Z",
+  "files": {
+    "kach.zpk": {
+      "sha256": "e24486ae08f942df1a0c418df9fa62916b10e1c21f7e0d8722eca851cb3a7ea3",
+      "size": 306775
+    },
+    "device.zip": {
+      "sha256": "ead47ff3791c525628be11626ed11ad036224375cb19047fba6ff81838011444",
+      "size": 311945
+    },
+    "project.zip": {
+      "sha256": "1dcb9070c10c7e36241a1a45be2e6ba9e1e1b4010d8c3969cb77a8ba5e1869bb",
+      "size": 1250974
+    },
+    "kach.watchface.json": {
+      "sha256": "6b5d72a0ddf7630ebb8a0e159a225ff40b20155316fc419432ed651ad096092f",
+      "size": 579757
+    },
+    "kach-watch.png": {
+      "sha256": "9cfd505c0954fcf7a3303831b1dee118018333e1c97f1e6801b869fc2a69e654",
+      "size": 496875
+    },
+    "kach-watch-200.png": {
+      "sha256": "0a119d2b77e09cdaa224253aad95f89f7227be38954250d6cf3e7bbed069524b",
+      "size": 46066
+    },
+    "kach-aod.png": {
+      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
+      "size": 233065
+    },
+    "kach-watch-qr.png": {
+      "sha256": "85ba9318bc976a1d3d5817fe99aea7e4a3e9353da90efaddf4a8a156c6d6b5b6",
+      "size": 1570043
+    }
+  }
+}
