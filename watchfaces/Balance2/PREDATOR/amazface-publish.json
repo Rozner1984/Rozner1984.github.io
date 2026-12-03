@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "4906547",
+  "name": "PREDATOR",
+  "slug": "PREDATOR",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-03T15:23:55.852Z",
+  "files": {
+    "PREDATOR.zpk": {
+      "sha256": "a782636053ed64325be56a28a76b13597787aa62c79b825858c313b5ba708391",
+      "size": 443950
+    },
+    "device.zip": {
+      "sha256": "2b2742c12782480e4396dafb66268ad92a99a26405566d78582270ae8d108d1f",
+      "size": 526609
+    },
+    "project.zip": {
+      "sha256": "d3998a7842666fc1a10f5d6426de78b27362681f38ce91345b1948b29571c2d4",
+      "size": 2245234
+    },
+    "PREDATOR.watchface.json": {
+      "sha256": "5170784410f4ecfcc847a38a1942bd87089f2470ec692833b616267c81dc89d6",
+      "size": 2442643
+    },
+    "PREDATOR-watch.png": {
+      "sha256": "6086e1486ab280a49c330b9cae5a3f1649aa1af9ff970cfe5a3c28e12aca4c1e",
+      "size": 744963
+    },
+    "PREDATOR-watch-200.png": {
+      "sha256": "d6f911dbedffdacd671f92c291af78921f27bba68a5a872818d3997d0cdace47",
+      "size": 60113
+    },
+    "PREDATOR-aod.png": {
+      "sha256": "b3e1f2bca9967ec757aa9a3b1a298c2ef79f5381e97b0206c8d9759d82ec9db2",
+      "size": 423019
+    },
+    "PREDATOR-watch-qr.png": {
+      "sha256": "bdc0b44954b3f733b7924896c3f8a1b71ddea05b7caefacb610823f2a4cdc4a9",
+      "size": 1912119
+    }
+  }
+}
