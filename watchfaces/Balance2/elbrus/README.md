@@ -17,7 +17,7 @@
 ![Зоны нажатия](elbrus-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-04T19:43:17.113Z
+- **Опубликовано:** 2026-12-04T19:51:04.762Z
 - **Установочный пакет:** [elbrus.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/elbrus/elbrus.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/elbrus/elbrus.zpk`
 
