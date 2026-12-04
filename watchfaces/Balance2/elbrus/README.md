@@ -10,8 +10,14 @@
 | :--: | :--: | :--: |
 | ![Дневной · основной](elbrus-watch.png) | ![Ночной](elbrus-night.png) | ![AOD](elbrus-aod.png) |
 
+## Зоны нажатия
+
+Номера на циферблате соответствуют списку справа: там указано, что открывается по нажатию.
+
+![Зоны нажатия](elbrus-tap-zones.png)
+
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-04T19:36:06.405Z
+- **Опубликовано:** 2026-12-04T19:38:56.850Z
 - **Установочный пакет:** [elbrus.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/elbrus/elbrus.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/elbrus/elbrus.zpk`
 
@@ -31,5 +37,6 @@
 - `elbrus-aod.png` — превью AOD в полном качестве
 - `elbrus-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `elbrus-watch-qr.png` — мокап часов с циферблатом и QR-кодом
+- `elbrus-tap-zones.png` — карта зон нажатия: что открывается по тапу
 - `elbrus.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
