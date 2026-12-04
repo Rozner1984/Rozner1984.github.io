@@ -5,39 +5,43 @@
   "name": "эльбрус",
   "slug": "elbrus",
   "version": "1.0.0",
-  "publishedAt": "2026-12-04T19:19:17.776Z",
+  "publishedAt": "2026-12-04T19:36:06.405Z",
   "files": {
     "elbrus.zpk": {
-      "sha256": "235c2eb327e3714c90b5d00f8a87b5478dde9f27b5b50e64975b82d558c575a0",
-      "size": 455672
+      "sha256": "a283d6f2504cb5d1174d101868169eb65a0c563ce78ba3f8335db1ceb1748f09",
+      "size": 674205
     },
     "device.zip": {
-      "sha256": "52962feaab2b0fe4df829555aa8766b3681bc20d176259001c6d1b7372042343",
-      "size": 457228
+      "sha256": "8ab0722d6d81aaa1753adbc1ed37d5f84161a76ffa4a0c90948c6c3175090361",
+      "size": 676174
     },
     "project.zip": {
-      "sha256": "41c4214929efce034b04ca6bf375f9f58f004e2de40f202cd3520aed0e0ecb61",
-      "size": 2254699
+      "sha256": "ca7b0baaf74adb0f233fa59b57dd47e56f33285e1838de177bcd56b459b30a58",
+      "size": 3048842
     },
     "elbrus.watchface.json": {
-      "sha256": "f20104c6518aca5989e13b5ae33d7f5706858466e3f5f6d5e4ed11b60e3da15b",
-      "size": 2397833
+      "sha256": "2a05b54b4074f962bfcb353c8c9addbaad96531ee3fb22c71f216a7ea8917de3",
+      "size": 2985828
     },
     "elbrus-watch.png": {
-      "sha256": "fd46803c3e234918f10021f6f73ef510ab7239f2dc912df32a9758403dc9336d",
-      "size": 788253
+      "sha256": "cac2fdb5068b335f5bf51494824d41b11bee8719278425574ce9e8340f49c328",
+      "size": 789999
     },
     "elbrus-watch-200.png": {
-      "sha256": "fe5930543b66cfc782f19f3cba2e1ac8de418cb25117ac534cc9c91e42d9e69e",
-      "size": 61654
+      "sha256": "c72648b388c1dc477dc571879f19664364500e42e0ecb35c0657ac502b59062e",
+      "size": 61962
+    },
+    "elbrus-night.png": {
+      "sha256": "0421d0321acf8d345b533007627832f27fa2329e1be1a176c0ac93b3a62668d8",
+      "size": 814284
     },
     "elbrus-aod.png": {
-      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
-      "size": 233065
+      "sha256": "a25ecaeb7373da88d9a57e58ddea540a2eac6478812e4762977f8480ed66dde8",
+      "size": 258042
     },
     "elbrus-watch-qr.png": {
-      "sha256": "fe12934993a9e29131b76568837bb2b861bb10b1185b65664cb20cbb6e2e0f7f",
-      "size": 1969440
+      "sha256": "eb85d607402ab194acbee776013dc6d655bd55742981340d3c78e44849ed7daf",
+      "size": 1974624
     }
   }
 }
