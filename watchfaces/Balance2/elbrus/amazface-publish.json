@@ -5,47 +5,47 @@
   "name": "эльбрус",
   "slug": "elbrus",
   "version": "1.0.0",
-  "publishedAt": "2026-12-04T19:51:04.762Z",
+  "publishedAt": "2026-12-04T19:57:14.662Z",
   "files": {
     "elbrus.zpk": {
-      "sha256": "27037c58462f2177aa058b2100349c3cb89e60e400bf6a22583c888fa9354fc0",
-      "size": 665215
+      "sha256": "e817e6e2c1469b6c59b3697147b25f6b8e374c3ae582c2502863e5ec946e259d",
+      "size": 661554
     },
     "device.zip": {
-      "sha256": "a1a4ad518b1a96c390e9fe673d608b90de1aa4ab4967e227317b242d52c0d6b4",
-      "size": 667149
+      "sha256": "c8a62f66a69f91088b2be9eb40b5900c2e3d6f1ad26503821ccef74a48e6fed6",
+      "size": 663564
     },
     "project.zip": {
-      "sha256": "e9e81c70284bc3c9c3718eb3f5e9ff29116cfe55d4f764735e150e9eeffc656c",
-      "size": 3039807
+      "sha256": "47462233d36dbe4681910a7c54debc4e1bc93b6e1ea55d0659eec6402b2aab7b",
+      "size": 3029029
     },
     "elbrus.watchface.json": {
-      "sha256": "db092cba715720c1718f677a3e0591424e3bda8615d55e799d09c1790c5fbf3d",
-      "size": 2976203
+      "sha256": "9ee0880604f10637b9b8cf42e47d612a0a559e656cd5628ce8291c393b10e3a2",
+      "size": 2966299
     },
     "elbrus-watch.png": {
-      "sha256": "c6de1ce597aa8ac166cd69ed59fb007ba2a33755a278e6450a6b5d69b4d588fe",
-      "size": 789749
+      "sha256": "f754462f57145e236a9c41adf8c1f9333dc582bd89d1a57d425fe9c841e7bd66",
+      "size": 789794
     },
     "elbrus-watch-200.png": {
-      "sha256": "5e31a2d6183ebcaea5c23e82aaf1e3bb1adbf229700eec54ff4a475ff46a5d83",
-      "size": 61938
+      "sha256": "1f8ef037e8633dd37846d0a66711dc321f50b94d7285c7f14dd063bf22c212fa",
+      "size": 61960
     },
     "elbrus-night.png": {
-      "sha256": "bdd56927e67878cfbb88aab6b849974131ecffb875946cd961e0e80f96bb1522",
-      "size": 814271
+      "sha256": "dadbc60002bffa9a03fe0848c0cae301cb174adc71815a21233f9ae931611a6b",
+      "size": 814321
     },
     "elbrus-aod.png": {
       "sha256": "a25ecaeb7373da88d9a57e58ddea540a2eac6478812e4762977f8480ed66dde8",
       "size": 258042
     },
     "elbrus-tap-zones.png": {
-      "sha256": "281d0d2197159c4ece1f475c86d2f93a57d2bff7b04439de7b59b0db3fab6928",
-      "size": 1344914
+      "sha256": "1cdd4bec869d8aeaf6a34c8955453bbb1c06f0e3f054618f9d0f296682ced892",
+      "size": 1345080
     },
     "elbrus-watch-qr.png": {
-      "sha256": "23fd61e985bcf16847fe06fc684dd2bc328d7f3a0e3abf3ee73686b408533bc9",
-      "size": 1974238
+      "sha256": "4ced53bd09a5ddb699b4219d28862cab0593c75cfb69c06503ead2fd547ebaa1",
+      "size": 1974027
     }
   }
 }
