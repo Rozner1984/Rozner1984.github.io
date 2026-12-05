@@ -17,7 +17,7 @@
 ![Зоны нажатия](woomen_fit-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-05T20:51:53.682Z
+- **Опубликовано:** 2026-12-05T20:56:25.678Z
 - **Установочный пакет:** [woomen_fit.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/woomen_fit/woomen_fit.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/woomen_fit/woomen_fit.zpk`
 
