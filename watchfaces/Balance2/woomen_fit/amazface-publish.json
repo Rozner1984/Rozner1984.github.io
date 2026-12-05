@@ -5,43 +5,43 @@
   "name": "woomen fit",
   "slug": "woomen_fit",
   "version": "1.0.0",
-  "publishedAt": "2026-12-05T20:56:25.678Z",
+  "publishedAt": "2026-12-05T20:59:28.623Z",
   "files": {
     "woomen_fit.zpk": {
-      "sha256": "98d8a0d1e818f7f1cea3cce8795228bd616b1ef26a37f9898eb9b7d68d2c60f9",
-      "size": 260983
+      "sha256": "6dcc6d4d3059fc2f46f5d15df3e88d6adbeab7359da85d814ffca9805d75f7e8",
+      "size": 260818
     },
     "device.zip": {
-      "sha256": "a9c8851a545c552248e19a32b16d1ef9eb1f19327e383c72ba32fb675b55e301",
-      "size": 261123
+      "sha256": "5a300a54d412616105f97439cfce1e8cfefb848be4aa76f5f08a245ab46bcce0",
+      "size": 260965
     },
     "project.zip": {
-      "sha256": "cd167005de1cfe4375e4b6a5271e1a7356900be3c29274b8050709378aa8030e",
-      "size": 1405507
+      "sha256": "a060cc192903731f95d95a9b6a5f6e81326882ed3cd1c4f8498b092a83104308",
+      "size": 1404409
     },
     "woomen_fit.watchface.json": {
-      "sha256": "05120e891a52925e03c756b9d039d68dd32df85004d0e9bedfff4127588bf7d7",
-      "size": 678686
+      "sha256": "a6abfa80f4a397cc6d85b7b91061987931ebfffc268c27f74e33b3c7265b39db",
+      "size": 678442
     },
     "woomen_fit-watch.png": {
-      "sha256": "e678d96c01538616eae0cc44f510d0754bd9f2f606d579a5865eedc7929cf0e2",
-      "size": 625304
+      "sha256": "f477ea4d95ae85fef40206e37d77e881e5c7f6c44cf138d90c660e23600e46e0",
+      "size": 625074
     },
     "woomen_fit-watch-200.png": {
-      "sha256": "c9650b5e8c999cb57756e4cbab943df2b16d7d9d9328ead87b8c49b229006d1a",
-      "size": 55652
+      "sha256": "f306027683b9fb56f49bcdff1a7a468014dcb8c1b6e87501b83258d0456be0a5",
+      "size": 55566
     },
     "woomen_fit-aod.png": {
       "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
       "size": 233065
     },
     "woomen_fit-tap-zones.png": {
-      "sha256": "44c19e3076557098952f05a896ba9f76bbe6f163b687f7c87bf91cdeb6241a2b",
-      "size": 1169317
+      "sha256": "5b68c4e05ff7fdd30b8ba6f159085ec9c8ec78a4b23006dcf48eee0ec7ceba92",
+      "size": 1168906
     },
     "woomen_fit-watch-qr.png": {
-      "sha256": "3f7aedc9eda234f94ebf126c8f390c54fba5f37240ae3f234c1dfe5754c3a02d",
-      "size": 1719124
+      "sha256": "040bdd22c2668fdb433bf6ec24111ed4959a21e884b243901daa1a6b958430a5",
+      "size": 1718490
     }
   }
 }
