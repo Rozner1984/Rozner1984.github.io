@@ -17,7 +17,7 @@
 ![Зоны нажатия](big_fitnes-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-05T18:54:27.156Z
+- **Опубликовано:** 2026-12-05T18:55:07.074Z
 - **Установочный пакет:** [big_fitnes.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/big_fitnes/big_fitnes.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/big_fitnes/big_fitnes.zpk`
 
