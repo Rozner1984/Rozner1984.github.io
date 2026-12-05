@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "5522587",
+  "name": "kgb",
+  "slug": "kgb",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-05T21:42:50.743Z",
+  "files": {
+    "kgb.zpk": {
+      "sha256": "60717826ccb75128fdc125677749e0110b6969ed2db85cdd51515693fbbaf580",
+      "size": 301353
+    },
+    "device.zip": {
+      "sha256": "9e3d32a5187fe4b1eca517ae3412aa5ee2fb3632c9f5f6ec2f2e8fa86bea5b1a",
+      "size": 301403
+    },
+    "project.zip": {
+      "sha256": "c4fe303084fe818a54b5d6c9a5be4e837203f2442b802ddf6faeb2c98429b72e",
+      "size": 1567492
+    },
+    "kgb.watchface.json": {
+      "sha256": "50520933aa0e8156cb38e75b74d726bbe6095d9aa5edbcf48d8f2af844b407c6",
+      "size": 770718
+    },
+    "kgb-watch.png": {
+      "sha256": "d81a794f68cff0290a917de7784be8d8bac877effc953068f1cefe32c05ed9d2",
+      "size": 675947
+    },
+    "kgb-watch-200.png": {
+      "sha256": "c6d003ce8ee832b71d51d3318df064032c6d9b663c7ea0c337b2109e2a86e9d4",
+      "size": 55956
+    },
+    "kgb-aod.png": {
+      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
+      "size": 233065
+    },
+    "kgb-watch-qr.png": {
+      "sha256": "e07cdbc6f0e06276aa1e8d889c6ab8c50156a82522e4dc46fe94b6695e129f13",
+      "size": 1810296
+    }
+  }
+}
