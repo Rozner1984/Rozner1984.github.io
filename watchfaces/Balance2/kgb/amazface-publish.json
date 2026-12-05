@@ -5,39 +5,39 @@
   "name": "kgb",
   "slug": "kgb",
   "version": "1.0.0",
-  "publishedAt": "2026-12-05T22:12:40.792Z",
+  "publishedAt": "2026-12-05T22:20:47.702Z",
   "files": {
     "kgb.zpk": {
-      "sha256": "b4168005aac1cb01f3c2bb9f1d5a9d636cdec2363f05e802dc55b595026a4373",
-      "size": 333357
+      "sha256": "0426e6d9dd0deb7ac7a95c12d1744dd1eb11afe1615780d9bd8f196d141c3c78",
+      "size": 346289
     },
     "device.zip": {
-      "sha256": "6f51af71d4fd46aef86c4afdf86040e88aff2c8a4132db1dc6908666c26a085a",
-      "size": 350285
+      "sha256": "154ffe4ecac3dc49e4cea0792c85894682cd20aab7227cf81d2e06258bc85220",
+      "size": 363487
     },
     "project.zip": {
-      "sha256": "f71439bcff1d3ac1f2ef2d4a8c1f2dc940eedcc2607f87b19739179edc25fde3",
-      "size": 1613514
+      "sha256": "89f10d2018ffe75f73ea5ea3a988db64d83b73c46c96bb1b6037791c9a9b1d7b",
+      "size": 1653894
     },
     "kgb.watchface.json": {
-      "sha256": "86b88d755c50d1c9c4ae9b327e35387f947d7f4c077fad9b54ada8a00d597816",
-      "size": 788463
+      "sha256": "bc37862068181fa525f8584b8abc5a30b227d5c0a2aec78a5c582e87fa7a574c",
+      "size": 817506
     },
     "kgb-watch.png": {
-      "sha256": "4ae8024c296180d97c008d62aba9b41b17464cf52a6f89c85ae8e6ede515065d",
-      "size": 708676
+      "sha256": "db33e190157c3a16efc4772d453ee69fc2ea4906034fa4f2f31e652b3294cf00",
+      "size": 717468
     },
     "kgb-watch-200.png": {
-      "sha256": "7d401578b9523d4250c2ee493d4028e72c283158f4d44547ab597e6605636a68",
-      "size": 57151
+      "sha256": "9d88a8ce7a5f44366d166ab499aab8b0022d3b70ad4672b49451ed726f7459b4",
+      "size": 57859
     },
     "kgb-aod.png": {
       "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
       "size": 233065
     },
     "kgb-watch-qr.png": {
-      "sha256": "28cd9e792d1d13e2acb5e4e47bf0be4f15ea06da98c73c078ab80659e8124dfa",
-      "size": 1858337
+      "sha256": "827f5784d26cade4e9e66a4266412231f5d0a0213ada1449e3814d54d9bebdb2",
+      "size": 1874025
     }
   }
 }
