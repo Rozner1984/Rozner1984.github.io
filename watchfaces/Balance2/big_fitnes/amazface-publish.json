@@ -5,43 +5,43 @@
   "name": "big fitnes",
   "slug": "big_fitnes",
   "version": "1.0.0",
-  "publishedAt": "2026-12-05T18:55:07.074Z",
+  "publishedAt": "2026-12-05T18:59:01.670Z",
   "files": {
     "big_fitnes.zpk": {
-      "sha256": "bfd2660fb8c97778a1244c0046f9df1992d01ec56c23d7b3fc49533cdcda4c1c",
-      "size": 205670
+      "sha256": "39e6c0e61734ee012d14d736cf77dfd5d7e057f19337ac597d9dfc5169cffef7",
+      "size": 206563
     },
     "device.zip": {
-      "sha256": "ca4c30bb376770e927d7432c3d26e033c504637174983b97d73c31cb6ac568f0",
-      "size": 221837
+      "sha256": "74920ebf39d37e79bd7b519bf64b06a4c51c2442c55487456e9ef94702b709f1",
+      "size": 222719
     },
     "project.zip": {
-      "sha256": "39c43ffa18e82ef116d21eb645e30150d2f19da520797c642ef72c9c1f904cb2",
-      "size": 1010321
+      "sha256": "303bba5acd2cff43b3998a8b0e0f5ab55986e536ecc4da1929b5936bce349350",
+      "size": 1008665
     },
     "big_fitnes.watchface.json": {
-      "sha256": "90bacb76a9b6360704dd7334ee2e77c07f063e7ef22a6a39df7533287deac625",
-      "size": 514663
+      "sha256": "e51aaf6fd52512c726f553b1ba87823278a0fa63254d52ac178a3ec690735524",
+      "size": 514371
     },
     "big_fitnes-watch.png": {
-      "sha256": "faab4e84d38b66b09e10bf80bc47858f0fb29cd732208751e9ab88f8d741364b",
-      "size": 477322
+      "sha256": "631211e2cdf627a45b866e403f41a2089609127d681168f57f22b4d45efa4ca5",
+      "size": 476582
     },
     "big_fitnes-watch-200.png": {
-      "sha256": "2457e8017f99094f1529c7379dce176f220e95a63501b1baed551931fa559f75",
-      "size": 48463
+      "sha256": "bbe59b1e3e7c612d0af746b5bd1d17ba5f901d2efd3c7fc7729a69a6a3d83666",
+      "size": 48366
     },
     "big_fitnes-aod.png": {
       "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
       "size": 233065
     },
     "big_fitnes-tap-zones.png": {
-      "sha256": "72e232c2346ab6dd061312708648d1d888fb59b6c658ceae23e1625939236919",
-      "size": 1015790
+      "sha256": "04a1544400555be109934074766b708d38218255313270a5791f2a2a1ee8eb9c",
+      "size": 1014852
     },
     "big_fitnes-watch-qr.png": {
-      "sha256": "077996abb1ef50306c23fd340a39eff27e51bf0bfcad50d4c524f9dec28eb311",
-      "size": 1505900
+      "sha256": "10c77661ff2e2b6824045f53af276632e8940365620d3702cfa12dee8c416657",
+      "size": 1505109
     }
   }
 }
