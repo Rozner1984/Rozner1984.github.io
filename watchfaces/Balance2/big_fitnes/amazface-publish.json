@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "8995644",
+  "name": "big fitnes",
+  "slug": "big_fitnes",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-05T18:50:54.624Z",
+  "files": {
+    "big_fitnes.zpk": {
+      "sha256": "505d4a2543c230fbbbacbb3ba4a7f6e7718cd4180b35ce2b27752198c59e574f",
+      "size": 205904
+    },
+    "device.zip": {
+      "sha256": "415f3a1b3cfbd9cbab7cbb604ab0f37a66e95e00d8eace4eefb7c2f745447f12",
+      "size": 222061
+    },
+    "project.zip": {
+      "sha256": "f0dffc336c8366a2a2d3d135363c28b5e207eec39b4ef97a1de53b9ac941d8bc",
+      "size": 1014779
+    },
+    "big_fitnes.watchface.json": {
+      "sha256": "d53868b7298c48b184ae223a6beeae5b9df70484943b9711c183f76ea5182494",
+      "size": 515707
+    },
+    "big_fitnes-watch.png": {
+      "sha256": "883e4ee48f10b7d6b945ea20fe5a7bc4cab7dd1be7f1157950695d5b152c6053",
+      "size": 479039
+    },
+    "big_fitnes-watch-200.png": {
+      "sha256": "7326e7fc18d180c628e3905e63ff378c2a55b75889ad5d65915af6d4e9cf254e",
+      "size": 48445
+    },
+    "big_fitnes-aod.png": {
+      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
+      "size": 233065
+    },
+    "big_fitnes-tap-zones.png": {
+      "sha256": "8a63073a317fdaf1bc5e3fbd6e5770edc1341de212da66014e0b3181c7429bd4",
+      "size": 1017434
+    },
+    "big_fitnes-watch-qr.png": {
+      "sha256": "dc476a4d72ea6a71d52a48ad1c04d7c523a0e89c3bb0101fbad127db17f9a5b5",
+      "size": 1508022
+    }
+  }
+}
