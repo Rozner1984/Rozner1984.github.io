@@ -5,39 +5,39 @@
   "name": "kgb v2",
   "slug": "kgb_v2",
   "version": "1.0.0",
-  "publishedAt": "2026-12-06T13:23:32.517Z",
+  "publishedAt": "2026-12-06T13:27:55.661Z",
   "files": {
     "kgb_v2.zpk": {
-      "sha256": "d0448f6fcb57f60c3b4c5168d6fc180189cff178c6df4a4b2b8c98c1965a3075",
-      "size": 205849
+      "sha256": "2bd9c838534fffec807b7318cf81e4e39981d9f449db658730539b664167de40",
+      "size": 207319
     },
     "device.zip": {
-      "sha256": "95ecd11962836b257e2caab84da2b4ffbdb33ae834acf051dd46de5a8ceeeee2",
-      "size": 206176
+      "sha256": "2389d2b2c8b7601fbd62fa31e87fa1adc05c5508f3822815bcadac92279dee67",
+      "size": 207628
     },
     "project.zip": {
-      "sha256": "31534d35bd8b0b3c62512e59b112409a2b4309b00b4b5dd2a9f8de46773c5ad1",
-      "size": 954132
+      "sha256": "e321e02e31aee81070d0e0bcbe8d8137bd9cf101da8989dfe92b4a6c68fee266",
+      "size": 952758
     },
     "kgb_v2.watchface.json": {
-      "sha256": "f86e86f7d227f65cef1fd1599274df5d1fc1b57c88d5772fbc849575933208c1",
-      "size": 550741
+      "sha256": "91204e9224a116a9ee50acb4e2b43ff8152c5d87be634d99a00947d5886fb4ff",
+      "size": 550485
     },
     "kgb_v2-watch.png": {
-      "sha256": "223f602951152a13c6e4dfa96f18bf254207e35bc0e7a1b2541c226ff5290d30",
-      "size": 486142
+      "sha256": "c5b01afddeda353f5714f82cd3a11e9c4c1642d4202bef36e333bf9f9cd8ebcb",
+      "size": 485239
     },
     "kgb_v2-watch-200.png": {
-      "sha256": "dfe72e8462821b2d4c548842d4dda7cab23c266a5aa46b2ad8c43dec8edae1c1",
-      "size": 47547
+      "sha256": "a665a719298a981e8ad0df2614c36a617240bc14c3222ec9957b610324ad0b7f",
+      "size": 47436
     },
     "kgb_v2-aod.png": {
       "sha256": "7263be97e1ad7247c0e7ba846a5699ab79de3239d3957f0e5e052097e5ffdabb",
       "size": 237356
     },
     "kgb_v2-watch-qr.png": {
-      "sha256": "f1224d044fdd5aa0a3982f5fd9fb1512a40b6f2d82f279596502e9232c1e9986",
-      "size": 1536268
+      "sha256": "f149712eb745853c4038a83decc899668195f927a8efb115233bbaa320f92aa2",
+      "size": 1535030
     }
   }
 }
