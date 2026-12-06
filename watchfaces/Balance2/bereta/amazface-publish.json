@@ -5,39 +5,39 @@
   "name": "берета",
   "slug": "bereta",
   "version": "1.0.0",
-  "publishedAt": "2026-12-06T20:22:07.433Z",
+  "publishedAt": "2026-12-06T20:28:44.663Z",
   "files": {
     "bereta.zpk": {
-      "sha256": "d39d816f2debe26673e10cd27fa03f2c1aed2a7726ab5a3b5bcd6c0dac23d1fb",
-      "size": 287090
+      "sha256": "a9d668de48b299b920196fc3ebae384973b7af9cd1c3de005410e91f54a7eb16",
+      "size": 262917
     },
     "device.zip": {
-      "sha256": "334818310df9a6f93b126aad133210442d1cb64fdffcea70e7407f267f98c078",
-      "size": 356482
+      "sha256": "0904cf36794be16a2e9d4f55af674ccb6e1c82b775c76f7a63a87117756e97b0",
+      "size": 283678
     },
     "project.zip": {
-      "sha256": "801a2eb3b13b5aab79613405da6de167edf6eaa84e00052fc83ce4d82ec92b0a",
-      "size": 1331175
+      "sha256": "d68ebe07f230e9a1bfc8c6f1f7139f93c264b76e4764ad124989ece62ffacc9d",
+      "size": 730090
     },
     "bereta.watchface.json": {
-      "sha256": "2f09fd039548922a0eea5d6e325a6a66385c66d5cb508af99e0b7305365455cf",
-      "size": 2674554
+      "sha256": "5b0c00f76117b23a5ad5d3547c5dd3d3b7a466f123f78ad21a1ea608554334ea",
+      "size": 2531403
     },
     "bereta-watch.png": {
-      "sha256": "51ed856558d67854e1e27f451198013bbec275ea289293565d08b14014ba8603",
-      "size": 487737
+      "sha256": "309786d0188470d37e013c39f37d7d82b1bc3a76f74d72d39ae762e3a4076691",
+      "size": 493045
     },
     "bereta-watch-200.png": {
-      "sha256": "70704289c2afac3c3ef4012bebadf6df174f5e6c6c792cb4cc8cf4098bcc2a1f",
-      "size": 47007
+      "sha256": "d3e584a1d07ef3af219616ed792ea912c9f6642b0af969f9ab21c4188becaff5",
+      "size": 47713
     },
     "bereta-aod.png": {
-      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
-      "size": 233065
+      "sha256": "4e69cbedb67078161b86fa53b03bc9dbf2930f38ac200431bbc904b65ac15b53",
+      "size": 247943
     },
     "bereta-watch-qr.png": {
-      "sha256": "e552fe4cbeaf50f92d4e376568d01810393232ce5e8201a9e4ec82e4f1f288ac",
-      "size": 1526189
+      "sha256": "1f473f5dedbf75e7b9afb7a02e580f6c3d4e2cecb0e980a60ec4c46d2d03a527",
+      "size": 1536340
     }
   }
 }
