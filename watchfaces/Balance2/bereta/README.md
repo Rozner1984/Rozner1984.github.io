@@ -11,7 +11,7 @@
 | ![Дневной · основной](bereta-watch.png) | ![AOD](bereta-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-06T20:22:07.433Z
+- **Опубликовано:** 2026-12-06T20:28:44.663Z
 - **Установочный пакет:** [bereta.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/bereta/bereta.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/bereta/bereta.zpk`
 
