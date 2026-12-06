@@ -11,7 +11,7 @@
 | ![Дневной · основной](kgb_v3-watch.png) | ![AOD](kgb_v3-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-06T07:51:57.632Z
+- **Опубликовано:** 2026-12-06T14:14:54.755Z
 - **Установочный пакет:** [kgb_v3.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/kgb_v3/kgb_v3.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/kgb_v3/kgb_v3.zpk`
 
