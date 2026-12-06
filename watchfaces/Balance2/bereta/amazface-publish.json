@@ -5,39 +5,39 @@
   "name": "берета",
   "slug": "bereta",
   "version": "1.0.0",
-  "publishedAt": "2026-12-06T20:19:19.777Z",
+  "publishedAt": "2026-12-06T20:22:07.433Z",
   "files": {
     "bereta.zpk": {
-      "sha256": "6f967dbc404d996d89265bb0a7576330b259aa939ed77f7e071f8abf10a162ef",
-      "size": 287584
+      "sha256": "d39d816f2debe26673e10cd27fa03f2c1aed2a7726ab5a3b5bcd6c0dac23d1fb",
+      "size": 287090
     },
     "device.zip": {
-      "sha256": "659165ec36c59e496ad1661fef91561d25e8d648fe19573dd49dfa896f523d62",
-      "size": 357854
+      "sha256": "334818310df9a6f93b126aad133210442d1cb64fdffcea70e7407f267f98c078",
+      "size": 356482
     },
     "project.zip": {
-      "sha256": "b2d4ad24549e8e499088cc71c4556ab8aee8e5d074309991d8212fdde8868bf0",
-      "size": 1329921
+      "sha256": "801a2eb3b13b5aab79613405da6de167edf6eaa84e00052fc83ce4d82ec92b0a",
+      "size": 1331175
     },
     "bereta.watchface.json": {
-      "sha256": "1f09c4b8cb1bf54122ac0d792237d69983528afa2ba3b3c160af22cfa6f43e26",
-      "size": 2674262
+      "sha256": "2f09fd039548922a0eea5d6e325a6a66385c66d5cb508af99e0b7305365455cf",
+      "size": 2674554
     },
     "bereta-watch.png": {
-      "sha256": "ee08efe840f47c71a82bc58c66451c32f8d6adca90ba1bdf59d53906304fb7ff",
-      "size": 487981
+      "sha256": "51ed856558d67854e1e27f451198013bbec275ea289293565d08b14014ba8603",
+      "size": 487737
     },
     "bereta-watch-200.png": {
-      "sha256": "1973f8663febf1ce9380b69f49534b92e46b85faef076300d3b41cfe3eb85c83",
-      "size": 46957
+      "sha256": "70704289c2afac3c3ef4012bebadf6df174f5e6c6c792cb4cc8cf4098bcc2a1f",
+      "size": 47007
     },
     "bereta-aod.png": {
       "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
       "size": 233065
     },
     "bereta-watch-qr.png": {
-      "sha256": "155b3c6ad71a40eeae7101c9d4bbb369d439265f5a1b72007ae2caf21a79ae05",
-      "size": 1525509
+      "sha256": "e552fe4cbeaf50f92d4e376568d01810393232ce5e8201a9e4ec82e4f1f288ac",
+      "size": 1526189
     }
   }
 }
