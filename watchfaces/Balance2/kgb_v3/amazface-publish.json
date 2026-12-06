@@ -5,39 +5,39 @@
   "name": "kgb v3",
   "slug": "kgb_v3",
   "version": "1.0.0",
-  "publishedAt": "2026-12-06T07:51:57.632Z",
+  "publishedAt": "2026-12-06T14:14:54.755Z",
   "files": {
     "kgb_v3.zpk": {
-      "sha256": "4ea20fcd6f344a2857539e7a7644b6148787e9659a8026a5b3b5e56d3ff1f100",
-      "size": 368832
+      "sha256": "f1b27cd57e096038bf51d97ed0861678c5a168960bc8665df6bc0fb4f50b50c3",
+      "size": 346358
     },
     "device.zip": {
-      "sha256": "b3dd73fa39c36e763d292d7dcefb6c1f9129972f83de9354c79f05679c0bb8ac",
-      "size": 372582
+      "sha256": "ee66ed3ca83b14ded737d6d62b5dfa17e776e659b5d568e5cdb8bfdaf93356af",
+      "size": 350073
     },
     "project.zip": {
-      "sha256": "0b5e17ecf463874aed4a184a285affbb4672f73abb20198655b7b949b272db73",
-      "size": 1679056
+      "sha256": "27ec84aca0213a8548c1b54498fbcd551392fe229a56c35ab8919d9b336934ff",
+      "size": 1668765
     },
     "kgb_v3.watchface.json": {
-      "sha256": "58c6bb4502b24006f8c0112c800258a094f1a9da2e71e0169e5ba29b387b1650",
-      "size": 817890
+      "sha256": "2fc118396aba78d4579a4b670633fa9658c8b062023edc38d9fa0d2bc3b9652c",
+      "size": 805877
     },
     "kgb_v3-watch.png": {
-      "sha256": "989679d35f5bc025e6cbc389d20d3fa10cff846a27dde6b9aa24a487c5b74e79",
-      "size": 717641
+      "sha256": "c3212a52431aad98779c9c64a78746101582c297c202d07628eec1fff632d944",
+      "size": 690935
     },
     "kgb_v3-watch-200.png": {
-      "sha256": "0694e5487bcb841979d9a5c9260441d607b8d82bf9fcdd6511978d75b0269f5b",
-      "size": 57857
+      "sha256": "1e56374c0f01afb91faf8595b5c19ec10412c4a8ab48821f552bba2bda6f8f64",
+      "size": 57382
     },
     "kgb_v3-aod.png": {
       "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
       "size": 233065
     },
     "kgb_v3-watch-qr.png": {
-      "sha256": "9bd2f17fed33818997939341180d987fcf03fd74b9ec52d48cc3a40fd7ae4ea0",
-      "size": 1855230
+      "sha256": "c6b51ee54a5f3fbbceeb3edd29078943c2488dddd378d5d184c6f8ec69dc0101",
+      "size": 1816896
     }
   }
 }
