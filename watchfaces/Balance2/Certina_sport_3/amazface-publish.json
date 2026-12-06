@@ -5,43 +5,43 @@
   "name": "Certina sport 3",
   "slug": "Certina_sport_3",
   "version": "1.0.0",
-  "publishedAt": "2026-12-06T21:47:53.674Z",
+  "publishedAt": "2026-12-06T21:52:12.339Z",
   "files": {
     "Certina_sport_3.zpk": {
-      "sha256": "ebde7c8bdac5d2d6b79b54b37252819e11432529e433f9e7b77507d251eed3b9",
-      "size": 244174
+      "sha256": "ba23ec587c56e0716d3f2188b48dd7452a85a7e4e0614117cde9acd65655d48b",
+      "size": 245697
     },
     "device.zip": {
-      "sha256": "3e519bd4d4207962ba623d576d97ad08d19907400d0c5b154966f09ab078ac80",
-      "size": 249902
+      "sha256": "134f69384859fc63c0e009700b17d5bf5517a6eb846ad3c48983e4e3e2f9bd8c",
+      "size": 251409
     },
     "project.zip": {
-      "sha256": "95e0f32f856b4d97bc4749b80ed6a4432bd8cc079f1681994ec972092ad1c852",
-      "size": 1050925
+      "sha256": "33378ccf32dc39bc2890fee187c6d819c6e554e9c693d52ed34c22c00a0f9333",
+      "size": 1050059
     },
     "Certina_sport_3.watchface.json": {
-      "sha256": "066d0dff0de58ba62ebc477955794a15dc9ad91943205caba19db37737abb2ca",
-      "size": 2830838
+      "sha256": "9f04fc78ff03f84e23f9fc9a83d5ea742e59e0be608fab449a153a74b2f78562",
+      "size": 2830622
     },
     "Certina_sport_3-watch.png": {
-      "sha256": "60bac73640b854dd2ed381cfcd2ee3ac3fca8a9aa98b8b22b3e9c0e931a403cc",
-      "size": 483642
+      "sha256": "eafaf043e1c679d0d0d10ca998d2b3969b89f23303e1f0dad3278c4cab560073",
+      "size": 483732
     },
     "Certina_sport_3-watch-200.png": {
-      "sha256": "b92bda15c411ad3946f8679093fd4240c29c7451b2231e1e4df34b1dff73268a",
-      "size": 46456
+      "sha256": "7ec7629f17fcae573a6f354cfe95acaf40855763942b3169a17fe3b7d0edc3fc",
+      "size": 46451
     },
     "Certina_sport_3-aod.png": {
       "sha256": "4613f23f3494a26b13bd9df1b0aec35625bf3ebaf2c3a18e10e3d65bf3637518",
       "size": 300742
     },
     "Certina_sport_3-tap-zones.png": {
-      "sha256": "5506864f217c56c6fc19366e01974ab0a4b033e3df1b48322f334ac76d7258ca",
-      "size": 1074517
+      "sha256": "ccebb9111f1442c965fbbef3eb7fbc672ddb16e2ebf5a1583eb4ffd442e87dc5",
+      "size": 1074851
     },
     "Certina_sport_3-watch-qr.png": {
-      "sha256": "166ce9bcf102dfa249ffc86913ab496e446d342af9e294de19d34cdeca69391c",
-      "size": 1564674
+      "sha256": "fa3f03bc52fd4b9ebd4a36254ac17df88e67bea62d390f319b7929cebe075520",
+      "size": 1564589
     }
   }
 }
