@@ -5,39 +5,43 @@
   "name": "хаки грин",
   "slug": "haki_grin",
   "version": "1.0.0",
-  "publishedAt": "2026-12-07T21:30:29.666Z",
+  "publishedAt": "2026-12-07T21:44:47.572Z",
   "files": {
     "haki_grin.zpk": {
-      "sha256": "96bf95c7586577e004a01b7b5cdaa88c0ba319c1ec8b952d777208fd9e3a587d",
-      "size": 394247
+      "sha256": "1ca2122397d8eec4632f45b274452f834fb4e2e76e642829245a908986fcd343",
+      "size": 399046
     },
     "device.zip": {
-      "sha256": "b3173c6420cc9ab84c3129528e2686f0e63ed65ff941197c4dbc54b72cf9542d",
-      "size": 394637
+      "sha256": "078ef4e83de2daeb5b1e71758dad8b787b2ea54237cdadfa7ce98d155578bc99",
+      "size": 399497
     },
     "project.zip": {
-      "sha256": "6dc54a79716ec9ca898383e3937426ee014693480fcef7b43011d3a61ee8bc2e",
-      "size": 1710919
+      "sha256": "3addac92933d877ae2583ae07f3552c2527288b605c6c356e2bedb7b0d18f8d7",
+      "size": 1726753
     },
     "haki_grin.watchface.json": {
-      "sha256": "4e648f0314bce5e2cfdb1a0b6ece1ba338036fe2d4ccbe74b055f664717de22a",
-      "size": 880722
+      "sha256": "faf998533c5d7e14747ae03b719d71090f781024114f6bb9245ab552c1aa0d15",
+      "size": 1557037
     },
     "haki_grin-watch.png": {
-      "sha256": "c3076e17a985aee2f11048aed35565fd3fb73e82170a3393df458138b2996f13",
-      "size": 708268
+      "sha256": "a3ae6130e80fb3a4ced2452a887eb710cb030fb610f72e2ad718985875df83a3",
+      "size": 709227
     },
     "haki_grin-watch-200.png": {
-      "sha256": "8885325c539d0c34c6762cde27c7b20ef6c665623bbc67f8e04d31fba41442ab",
-      "size": 56397
+      "sha256": "2e320bfd0d4913a54f838ad1f9952bc345cabc2374ef8238722e76fcebb6c3c9",
+      "size": 56346
     },
     "haki_grin-aod.png": {
-      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
-      "size": 233065
+      "sha256": "2c6ee0fd8f4df196244cb64a2753249f925b4c16be087b7688869db7c793bdd8",
+      "size": 241847
+    },
+    "haki_grin-tap-zones.png": {
+      "sha256": "21e1dca9fad4e23bfe8b2668182e47119dde02a3a3ac81e73a6261523343687d",
+      "size": 1263207
     },
     "haki_grin-watch-qr.png": {
-      "sha256": "5f54656d725b424a50891f00179bf25d769a62fed09d61fb192899fac994b2ee",
-      "size": 1827942
+      "sha256": "e7803c192f8f5b34694c3f6dfa753d98a1b5bfc9a3b299766c51e3b08de0f341",
+      "size": 1829441
     }
   }
 }
