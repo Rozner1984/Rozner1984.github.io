@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "9909514",
+  "name": "хаки грин",
+  "slug": "haki_grin",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-07T21:30:29.666Z",
+  "files": {
+    "haki_grin.zpk": {
+      "sha256": "96bf95c7586577e004a01b7b5cdaa88c0ba319c1ec8b952d777208fd9e3a587d",
+      "size": 394247
+    },
+    "device.zip": {
+      "sha256": "b3173c6420cc9ab84c3129528e2686f0e63ed65ff941197c4dbc54b72cf9542d",
+      "size": 394637
+    },
+    "project.zip": {
+      "sha256": "6dc54a79716ec9ca898383e3937426ee014693480fcef7b43011d3a61ee8bc2e",
+      "size": 1710919
+    },
+    "haki_grin.watchface.json": {
+      "sha256": "4e648f0314bce5e2cfdb1a0b6ece1ba338036fe2d4ccbe74b055f664717de22a",
+      "size": 880722
+    },
+    "haki_grin-watch.png": {
+      "sha256": "c3076e17a985aee2f11048aed35565fd3fb73e82170a3393df458138b2996f13",
+      "size": 708268
+    },
+    "haki_grin-watch-200.png": {
+      "sha256": "8885325c539d0c34c6762cde27c7b20ef6c665623bbc67f8e04d31fba41442ab",
+      "size": 56397
+    },
+    "haki_grin-aod.png": {
+      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
+      "size": 233065
+    },
+    "haki_grin-watch-qr.png": {
+      "sha256": "5f54656d725b424a50891f00179bf25d769a62fed09d61fb192899fac994b2ee",
+      "size": 1827942
+    }
+  }
+}
