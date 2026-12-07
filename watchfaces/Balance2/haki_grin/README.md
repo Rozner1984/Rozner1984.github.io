@@ -10,8 +10,14 @@
 | :--: | :--: |
 | ![Дневной · основной](haki_grin-watch.png) | ![AOD](haki_grin-aod.png) |
 
+## Зоны нажатия
+
+Номера на циферблате соответствуют списку справа: там указано, что открывается по нажатию.
+
+![Зоны нажатия](haki_grin-tap-zones.png)
+
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-07T21:30:29.666Z
+- **Опубликовано:** 2026-12-07T21:44:47.572Z
 - **Установочный пакет:** [haki_grin.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/haki_grin/haki_grin.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/haki_grin/haki_grin.zpk`
 
@@ -30,5 +36,6 @@
 - `haki_grin-aod.png` — превью AOD в полном качестве
 - `haki_grin-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `haki_grin-watch-qr.png` — мокап часов с циферблатом и QR-кодом
+- `haki_grin-tap-zones.png` — карта зон нажатия: что открывается по тапу
 - `haki_grin.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
