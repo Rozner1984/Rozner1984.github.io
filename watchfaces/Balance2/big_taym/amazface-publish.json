@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "7841216",
+  "name": "биг тайм",
+  "slug": "big_taym",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-07T20:11:54.712Z",
+  "files": {
+    "big_taym.zpk": {
+      "sha256": "abe69d7a6cd89b852225b01a7a6bd45aa08e3a1f0c3b93d18226752761129be5",
+      "size": 122068
+    },
+    "device.zip": {
+      "sha256": "1d6dde180165ff29ffc3a97fd73ad8447e2fdaa0fb533625fce642cad78828cc",
+      "size": 162838
+    },
+    "project.zip": {
+      "sha256": "af54e9454acd4ac44233b2d39b2cb56f3e65769c4f6506afa2f52cf88ce10a08",
+      "size": 674532
+    },
+    "big_taym.watchface.json": {
+      "sha256": "472e58587c5c22617a017cd26c95d77aa4b995fbdf7b0a533b03226b68f6bc6f",
+      "size": 286852
+    },
+    "big_taym-watch.png": {
+      "sha256": "87c0d385d0a7d52d5b9c369b89d3b9d3c5e097ba5b130c82cdaff1c00b4f5835",
+      "size": 454553
+    },
+    "big_taym-watch-200.png": {
+      "sha256": "5f7c3ba3c8412ddd8815f116118cb0c8519c65ca1c1a246c40a3ee51c717d1ea",
+      "size": 35902
+    },
+    "big_taym-aod.png": {
+      "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
+      "size": 293274
+    },
+    "big_taym-tap-zones.png": {
+      "sha256": "2bc52efd16c1eb0df89ce0114c820c3e57c7973b837f2016f1ce2c25536811eb",
+      "size": 1070877
+    },
+    "big_taym-watch-qr.png": {
+      "sha256": "2a21ac735778fca5f0e2b1296bae6e80fbf35012513d44a57904c1e252703244",
+      "size": 1297607
+    }
+  }
+}
