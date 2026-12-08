@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "4070492",
+  "name": "руна",
+  "slug": "runa",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-08T14:22:34.823Z",
+  "files": {
+    "runa.zpk": {
+      "sha256": "437187023d0772bed20bb313e05077f09107f6528622ff6e01fea3f8f0b99e4a",
+      "size": 602676
+    },
+    "device.zip": {
+      "sha256": "449ac3c28b5348326865e98e10f7da478409122dc79e3f1bee58644a767b0941",
+      "size": 611142
+    },
+    "project.zip": {
+      "sha256": "07a6ae655843a7d55406009faab0bb63715a20c28e82c38c123e6919f48d35f5",
+      "size": 2121416
+    },
+    "runa.watchface.json": {
+      "sha256": "923820467d2fec3210a208a38cf94bedf69624336fb233cf146bcd432a4702ef",
+      "size": 2422458
+    },
+    "runa-watch.png": {
+      "sha256": "5bed5bcb24a8f5d6bf84160d8f42c91ba99f079cf34dc382275e5b53afaaedf1",
+      "size": 771980
+    },
+    "runa-watch-200.png": {
+      "sha256": "092c0b55a668d3ecab682cbe915b5ef252d92b7a241f895b163563d29d9c86df",
+      "size": 60245
+    },
+    "runa-aod.png": {
+      "sha256": "1009b68ff06bc41811f2ab25d940ac463a660cc90d34ef95213d54e627655e42",
+      "size": 526052
+    },
+    "runa-watch-qr.png": {
+      "sha256": "709ebaa17751eaa842669d0e5a84c9789a22bef9b9b464c299d0cc7940f2012f",
+      "size": 1959426
+    }
+  }
+}
