@@ -5,43 +5,43 @@
   "name": "биг тайм",
   "slug": "big_taym",
   "version": "1.0.0",
-  "publishedAt": "2026-12-08T05:59:14.757Z",
+  "publishedAt": "2026-12-08T06:04:20.480Z",
   "files": {
     "big_taym.zpk": {
-      "sha256": "a6bb7d1cb19b83086c1b8745ad7c437c13e6ccc158e195260644e7644c7d31e3",
-      "size": 76145
+      "sha256": "12fc2517ea49504038d11c2ec2d01ba75d433511053c2ef9d4bc0610f3e326b6",
+      "size": 76069
     },
     "device.zip": {
-      "sha256": "059c5b71cbf7d30e68d2710ef5f6d98487080865bea622a390d6f60f53ea97f7",
-      "size": 117856
+      "sha256": "c3e32f61b2dd01014b09c36c978a2e1f82d8850b793f56b099a34da6f911e655",
+      "size": 117605
     },
     "project.zip": {
-      "sha256": "616750210adbfe55aa76f96c5a17c063c213d144322e48c9018be0489d0469a0",
-      "size": 550969
+      "sha256": "5465184ab1a82cfa4281c0b4c06e7cc4ec004ed3ce584805ec8c335640285841",
+      "size": 546433
     },
     "big_taym.watchface.json": {
-      "sha256": "bbd3951a94dfaa86c88fe6105f47e93e39a2ec9734fdcdbdc13c399bdddeec0b",
-      "size": 295958
+      "sha256": "2f70a7d735588b53f950f42e327088460534d7f0f85b577b5d00462cc23fe5fd",
+      "size": 296170
     },
     "big_taym-watch.png": {
-      "sha256": "1c928f625de0653bc23bdd8328c84880ef36016455f0a52e675362c6505b74fc",
-      "size": 455820
+      "sha256": "df03e8aac9496ba51aadcaabf74d7b4365c21546c31c212f45710b0fd122efdd",
+      "size": 455690
     },
     "big_taym-watch-200.png": {
-      "sha256": "addfff85f4b81012e1958e914d22eea4b237ad3b12ae9535b0ea17907670b471",
-      "size": 36010
+      "sha256": "cee5c1c98f3f2b2fba475d0e18df7d7239c1a7aff3880003b90a1730543fc33b",
+      "size": 36087
     },
     "big_taym-aod.png": {
       "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
       "size": 293274
     },
     "big_taym-tap-zones.png": {
-      "sha256": "159bc91444bf8f8095f5736b4f6b37338c000436b4a3c7f765741c50fada0240",
-      "size": 1071513
+      "sha256": "1bfc6010f163b1f620cbf75a746ef69867275a3d45c43fc7bc2e4a8590ec23b9",
+      "size": 1071967
     },
     "big_taym-watch-qr.png": {
-      "sha256": "fed82217715c3b35ebc5273627ea2f9c3158995312283a0a3e6d55ae95462d2c",
-      "size": 1298923
+      "sha256": "82b6c8cf2ab4a544c538cda98784c294075944c9723ecb6e7bebbbe27eefc967",
+      "size": 1299014
     }
   }
 }
