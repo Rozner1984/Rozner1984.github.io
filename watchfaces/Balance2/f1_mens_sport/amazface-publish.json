@@ -5,43 +5,39 @@
   "name": "f1 mens sport",
   "slug": "f1_mens_sport",
   "version": "1.0.0",
-  "publishedAt": "2026-12-08T19:57:30.599Z",
+  "publishedAt": "2026-12-08T20:03:29.986Z",
   "files": {
     "f1_mens_sport.zpk": {
-      "sha256": "532193cdd33f2fdfc80db85a0dd036e7c2fe4edbab0d1f2dd6a86d2392c885b3",
-      "size": 119888
+      "sha256": "83718e3c3258666bebe8dc727142f1ddeb73c4e684300b658267a32a4d0f725c",
+      "size": 114738
     },
     "device.zip": {
-      "sha256": "475425a8225190ba6e24d88f65030ff0443538c20f51f13077bcf067d82c7f98",
-      "size": 178797
+      "sha256": "3c86b473f8794a1951f918ffca7743d56be239418ac80b6bc845911750667325",
+      "size": 164101
     },
     "project.zip": {
-      "sha256": "ec599a313942e3f7d7786eba29081beec8cf84a623ada0ff63eeed3c32e7037b",
-      "size": 594464
+      "sha256": "f2be9b12daee513b0fde9c02746a8de13ba0fd0296d4603dad181e976807fded",
+      "size": 538541
     },
     "f1_mens_sport.watchface.json": {
-      "sha256": "c8d850dce7ceb496dc3013acc4b61ea987d7f79d740a57e7b2e96af9a4d656d7",
-      "size": 346075
+      "sha256": "f2c1604ac370d11a14198278361caac7608facbb470f99344ee21c9f845759e5",
+      "size": 360516
     },
     "f1_mens_sport-watch.png": {
-      "sha256": "e1e33e0350f67f3ed5c62df3dbd40a8597d45088db746caa26edd80580c2f962",
-      "size": 361385
+      "sha256": "f06008166f76aa41b6c7f8c29c50460b9b707217bb41cf1f56e4a1e33589633f",
+      "size": 340936
     },
     "f1_mens_sport-watch-200.png": {
-      "sha256": "886255a84ec2a190a486de95ec348020ab26d4be07c60b8d49d62e7b886d5c19",
-      "size": 37696
+      "sha256": "0a13ca2fbbeac1008421e80e11f0b7a0bbc8ea8739e0235f6b295c0bf0025c53",
+      "size": 34969
     },
     "f1_mens_sport-aod.png": {
       "sha256": "fae6aaa42182fb71cbc7d72b38ec23c93331377d830641504c8a766a3f1999f7",
       "size": 256924
     },
-    "f1_mens_sport-tap-zones.png": {
-      "sha256": "c7233047c48ab46400e692df252c2659046e4fac9514b9b0d94c14c2055deb74",
-      "size": 931677
-    },
     "f1_mens_sport-watch-qr.png": {
-      "sha256": "c51fdade64def3135d1f3076e2a87e4c87f38c6dfa8a6a62bf3f1360e3b05019",
-      "size": 1380891
+      "sha256": "308826b81235d2210d8645e96f8a0b91b445c8b0fffcd5770baafc526fe8fa93",
+      "size": 1341206
     }
   }
 }
