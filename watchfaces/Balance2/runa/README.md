@@ -11,7 +11,7 @@
 | ![Дневной · основной](runa-watch.png) | ![AOD](runa-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-08T14:31:05.065Z
+- **Опубликовано:** 2026-12-08T14:39:03.537Z
 - **Установочный пакет:** [runa.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/runa/runa.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/runa/runa.zpk`
 
