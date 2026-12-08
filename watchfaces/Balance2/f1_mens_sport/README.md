@@ -6,9 +6,9 @@
 
 ## Превью циферблата
 
-| Дневной · основной | AOD |
-| :--: | :--: |
-| ![Дневной · основной](f1_mens_sport-watch.png) | ![AOD](f1_mens_sport-aod.png) |
+| Дневной · основной | Ночной | AOD |
+| :--: | :--: | :--: |
+| ![Дневной · основной](f1_mens_sport-watch.png) | ![Ночной](f1_mens_sport-night.png) | ![AOD](f1_mens_sport-aod.png) |
 
 ## Зоны нажатия
 
@@ -17,7 +17,7 @@
 ![Зоны нажатия](f1_mens_sport-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-08T20:46:05.779Z
+- **Опубликовано:** 2026-12-08T20:51:29.885Z
 - **Установочный пакет:** [f1_mens_sport.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/f1_mens_sport/f1_mens_sport.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/f1_mens_sport/f1_mens_sport.zpk`
 
@@ -33,6 +33,7 @@
 - `device.zip` — содержимое для устройства (то же, что внутри пакета)
 - `project.zip` — полный проект Zepp OS
 - `f1_mens_sport-watch.png` — дневной, основной циферблат в полном качестве
+- `f1_mens_sport-night.png` — ночной циферблат в полном качестве
 - `f1_mens_sport-aod.png` — превью AOD в полном качестве
 - `f1_mens_sport-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `f1_mens_sport-watch-qr.png` — мокап часов с циферблатом и QR-кодом
