@@ -5,39 +5,39 @@
   "name": "руна",
   "slug": "runa",
   "version": "1.0.0",
-  "publishedAt": "2026-12-08T15:01:19.304Z",
+  "publishedAt": "2026-12-08T15:34:17.755Z",
   "files": {
     "runa.zpk": {
-      "sha256": "1796225b40d03db733e3a5ac0171e6c0393a0a26daa3c404082571359e505434",
-      "size": 679592
+      "sha256": "ecec79c4a6c49c3f4ecf5690639b0c458a86571bb26a50fdf3a2bea3cef42d3b",
+      "size": 681707
     },
     "device.zip": {
-      "sha256": "135f383ed0406af75ea24b56e85e4a0f25ce3df2db84e4236d0f7228b4cae7d2",
-      "size": 686833
+      "sha256": "608b2f2f115847dd0b36cd432752008f279481d6aafaf2fb015530bced275190",
+      "size": 688929
     },
     "project.zip": {
-      "sha256": "cb812c2d6921f1e6f1f92f554e5ad82b40612ba08e94c2cb67ee3b73f403ca01",
-      "size": 2613159
+      "sha256": "657988722b9d388f8697e96316c8f592b952f7db090519a6349b58cdea9df22a",
+      "size": 2610432
     },
     "runa.watchface.json": {
-      "sha256": "6aad34ab302ac691d39dcc77d273d64143787f19fb9000e15cf55cabed939f85",
-      "size": 2549746
+      "sha256": "9aea90602f0c2bc1889a02cf1f4f6606755a4b9aae94974bb524265e51757d3e",
+      "size": 2641889
     },
     "runa-watch.png": {
-      "sha256": "b18c96ea6bff5e0f98e0dd4ab7ea801949322ab861041416c89e392e8060f25d",
-      "size": 786171
+      "sha256": "7ee8749e96a2afb72260bb7928b3a29510693aa0ffbc0adcfd8788125ed23e7a",
+      "size": 776492
     },
     "runa-watch-200.png": {
-      "sha256": "2c628f855a3eab54b845ea29c55708e6a96d706cb822f6cfde88d073f6902787",
-      "size": 61223
+      "sha256": "b2d24b7dab6ca59d4e3836815773076d13790016264c442e03f57c56bf659b04",
+      "size": 61203
     },
     "runa-aod.png": {
-      "sha256": "cb738883854c55bacd74ecfe831d336bdcb14c1f5a28f579f053571d19202d73",
+      "sha256": "2772350a2de322a74aae890418f5c15ca06f011f3f2983711868dbeade6754b1",
       "size": 526047
     },
     "runa-watch-qr.png": {
-      "sha256": "7e74cee5c48aded4a06883790093946ace6398072fbabd4e0e5c1854ddbc3d23",
-      "size": 1989482
+      "sha256": "91c06407a64a2cd819d617cc896c29c5edc0e069cc8cf95666511855580f339a",
+      "size": 1974614
     }
   }
 }
