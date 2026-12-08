@@ -5,39 +5,39 @@
   "name": "руна",
   "slug": "runa",
   "version": "1.0.0",
-  "publishedAt": "2026-12-08T14:41:46.524Z",
+  "publishedAt": "2026-12-08T14:49:14.672Z",
   "files": {
     "runa.zpk": {
-      "sha256": "5e430b1fe559f56b512299fbfc6c4d6512badafb7b72e088016e6e182447f8c6",
-      "size": 633940
+      "sha256": "8b5589792a80221c35fbce0ff8ec73062a50ab32c5583dfd2a98fd8088c8d06c",
+      "size": 634574
     },
     "device.zip": {
-      "sha256": "e0af4cf9ae1c51666f04f25f6f28ee9b5f2cfe655e6a6104ca8380e9057a8620",
-      "size": 639272
+      "sha256": "5c0cde1ec55c382d240b69e6447bfe72ac870aaea73d6e4a86649d4303df4858",
+      "size": 639902
     },
     "project.zip": {
-      "sha256": "e83f0f4cfd9b02890aae0536098729fc9818adbd2a268a4aa720784373a35315",
-      "size": 2484936
+      "sha256": "af331924a16d52cc67f402be36c03d2e5d2af67599ddaa5a25ec7d4f3106b911",
+      "size": 2484204
     },
     "runa.watchface.json": {
-      "sha256": "340ae793a92dbf1ef34565b494956e65c6218dca8ccf9983cd186b1faa2c7332",
-      "size": 2548622
+      "sha256": "5500d4316b9e97416576601236ae2186abb4c0c64a6fcc113f5e2025b0a67a63",
+      "size": 2548440
     },
     "runa-watch.png": {
-      "sha256": "c6d568bd29a6598f170234edf3ebd636dcb441fea934422d18278e8504e74016",
-      "size": 778729
+      "sha256": "51dd6ac4858358c99f6699ab56efec233dc7e446189949164ce8782aa2180054",
+      "size": 777673
     },
     "runa-watch-200.png": {
-      "sha256": "55a9a02683945d691508f553b083837cf1a092f6d8a73527ff49a2fe2f400f1f",
-      "size": 60799
+      "sha256": "3d9f643f9dacbf4cd1b8ba6b20ce3813c41d3087af8ee8f613d3505db31d11e8",
+      "size": 60833
     },
     "runa-aod.png": {
       "sha256": "1009b68ff06bc41811f2ab25d940ac463a660cc90d34ef95213d54e627655e42",
       "size": 526052
     },
     "runa-watch-qr.png": {
-      "sha256": "e86a2d21fb3be4b596c96a83ac5d34b4556d52ffcb1d4cccf67602b3ce259b88",
-      "size": 1976732
+      "sha256": "7bf22ce55ebf3d303278d6a2f97c86e316a363d4bcde7dcd027b9c8f3949f0cd",
+      "size": 1976063
     }
   }
 }
