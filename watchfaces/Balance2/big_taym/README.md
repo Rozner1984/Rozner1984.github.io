@@ -17,7 +17,7 @@
 ![Зоны нажатия](big_taym-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-08T05:59:14.757Z
+- **Опубликовано:** 2026-12-08T06:04:20.480Z
 - **Установочный пакет:** [big_taym.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/big_taym/big_taym.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/big_taym/big_taym.zpk`
 
