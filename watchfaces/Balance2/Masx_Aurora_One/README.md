@@ -11,7 +11,7 @@
 | ![Дневной · основной](Masx_Aurora_One-watch.png) | ![AOD](Masx_Aurora_One-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-08T18:01:35.321Z
+- **Опубликовано:** 2026-12-08T18:30:34.026Z
 - **Установочный пакет:** [Masx_Aurora_One.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Masx_Aurora_One/Masx_Aurora_One.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Masx_Aurora_One/Masx_Aurora_One.zpk`
 
