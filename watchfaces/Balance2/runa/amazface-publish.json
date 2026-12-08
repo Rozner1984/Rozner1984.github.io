@@ -5,39 +5,39 @@
   "name": "руна",
   "slug": "runa",
   "version": "1.0.0",
-  "publishedAt": "2026-12-08T14:27:25.876Z",
+  "publishedAt": "2026-12-08T14:31:05.065Z",
   "files": {
     "runa.zpk": {
-      "sha256": "60f088a4eca9a071d44f94c99e16e8f57627fab1900b32d9494043b15053d415",
-      "size": 632113
+      "sha256": "4ffc7dca2b41452f94227ebd1f40367c3762cce5fcfadeb14f336bbe231b8fc5",
+      "size": 633271
     },
     "device.zip": {
-      "sha256": "683a5e296961986aadf76aefc076b3689463d09d65b7a3407b10b0ba0071233f",
-      "size": 637434
+      "sha256": "b85944b2e73efb83754d13c2813974f642e51436b1b398abc06de62f8a10a1b0",
+      "size": 638594
     },
     "project.zip": {
-      "sha256": "c3dbee3aa6ce69299e16447152b8490aa6d6e041c2ec06cd937dbb2704ce289b",
-      "size": 2495538
+      "sha256": "8071602689826933b25b1464a8324d324dd98d28b495832eaf0157ce013a36d0",
+      "size": 2492472
     },
     "runa.watchface.json": {
-      "sha256": "cf378a0a4f2b2ca83f2d1436da01c0a1774b9874064dd8cc5a7e65887f9b9765",
-      "size": 2550926
+      "sha256": "7eed4fd5f7101ba08c8244d474d8b459342a8921a41eedb5375b4c70ea8cc803",
+      "size": 2550210
     },
     "runa-watch.png": {
-      "sha256": "4be77395247718abfc7558a7bfbfa9435c2b83f8a469be167ea007dd31d6fe1c",
-      "size": 783925
+      "sha256": "3c4787b84170072d8e0f97ed4c1f05d62cd1b4b9d6fa82d470c501824727800c",
+      "size": 782038
     },
     "runa-watch-200.png": {
-      "sha256": "a7158d81ac6f8edd9ae44357575491a5d55df6ee33754e0df3d4886d0750c109",
-      "size": 61189
+      "sha256": "58594efe0965157f2526b713f9ef3248e08b1e77d65a91eeccf3053fea52729d",
+      "size": 61110
     },
     "runa-aod.png": {
-      "sha256": "1009b68ff06bc41811f2ab25d940ac463a660cc90d34ef95213d54e627655e42",
-      "size": 526052
+      "sha256": "2772350a2de322a74aae890418f5c15ca06f011f3f2983711868dbeade6754b1",
+      "size": 526047
     },
     "runa-watch-qr.png": {
-      "sha256": "3d0f2f2b60e5fce18e515580b78647fd7b23eb5711abca72a3e367e2cb40c0da",
-      "size": 1985452
+      "sha256": "d81f28eca14a7c8220aa930dd92cff3ffe69f56ea01ff21e3f3e074040f61a08",
+      "size": 1982068
     }
   }
 }
