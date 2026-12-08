@@ -10,8 +10,14 @@
 | :--: | :--: |
 | ![Дневной · основной](f1_mens_sport-watch.png) | ![AOD](f1_mens_sport-aod.png) |
 
+## Зоны нажатия
+
+Номера на циферблате соответствуют списку справа: там указано, что открывается по нажатию.
+
+![Зоны нажатия](f1_mens_sport-tap-zones.png)
+
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-08T20:03:29.986Z
+- **Опубликовано:** 2026-12-08T20:46:05.779Z
 - **Установочный пакет:** [f1_mens_sport.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/f1_mens_sport/f1_mens_sport.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/f1_mens_sport/f1_mens_sport.zpk`
 
@@ -30,5 +36,6 @@
 - `f1_mens_sport-aod.png` — превью AOD в полном качестве
 - `f1_mens_sport-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `f1_mens_sport-watch-qr.png` — мокап часов с циферблатом и QR-кодом
+- `f1_mens_sport-tap-zones.png` — карта зон нажатия: что открывается по тапу
 - `f1_mens_sport.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
