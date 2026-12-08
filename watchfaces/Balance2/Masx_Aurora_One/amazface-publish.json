@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "3129143",
+  "name": "Masx Aurora One",
+  "slug": "Masx_Aurora_One",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-08T17:44:23.842Z",
+  "files": {
+    "Masx_Aurora_One.zpk": {
+      "sha256": "7fde4fd44a87f22daa64291339195728783d2ac6649c35312745ecee32a4c84d",
+      "size": 39405
+    },
+    "device.zip": {
+      "sha256": "874269ad3cf9084e4c8fe246f8efdf72f0ca614804f836526434e3ec545602f1",
+      "size": 71493
+    },
+    "project.zip": {
+      "sha256": "2121c1faaadca705b7c7b537ac7d894157c096d1fceb3f2d032881e273c3a5d3",
+      "size": 350719
+    },
+    "Masx_Aurora_One.watchface.json": {
+      "sha256": "12b7c8c26215ef5a0aa834dd0b7b501f179383dff477c5b136089d927fed27c2",
+      "size": 175536
+    },
+    "Masx_Aurora_One-watch.png": {
+      "sha256": "39e111d8d953a1dc363dbb684e5f2ba0219b206dc227b55dc13beffcd21a0aee",
+      "size": 313484
+    },
+    "Masx_Aurora_One-watch-200.png": {
+      "sha256": "36eaad581171d18f48a483f783a503f027d0edc9f310d08c9166309b99f8e20e",
+      "size": 34112
+    },
+    "Masx_Aurora_One-aod.png": {
+      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
+      "size": 233065
+    },
+    "Masx_Aurora_One-watch-qr.png": {
+      "sha256": "c771d282acaae4b02f68b1a38aa72ce29729409053728b396de43355d3018e7a",
+      "size": 1306778
+    }
+  }
+}
