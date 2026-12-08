@@ -5,39 +5,39 @@
   "name": "Masx Aurora One",
   "slug": "Masx_Aurora_One",
   "version": "1.0.0",
-  "publishedAt": "2026-12-08T17:46:32.336Z",
+  "publishedAt": "2026-12-08T17:47:00.806Z",
   "files": {
     "Masx_Aurora_One.zpk": {
-      "sha256": "45888f784deaf38794366b297752f986234b0eada8190c3613f9f9288db2f302",
-      "size": 39315
+      "sha256": "9b25078eb4949b3b7459cf7a8e1e0166021f3657268fde4ff154c1664c6a0465",
+      "size": 39690
     },
     "device.zip": {
-      "sha256": "689fb0a7d4bc5d47b5f81e4da254773a79d4c7771863f33a65a4706b26b61d8e",
-      "size": 71269
+      "sha256": "e52c7439c814558ca6761bd7006acae8fe46ec3d3aa1cc0893bc11ecf7b9ada5",
+      "size": 72276
     },
     "project.zip": {
-      "sha256": "646f242d90b69081240b73989f234585db1ddc225dd7239e9dedbfff80c1c6c8",
-      "size": 354157
+      "sha256": "df631f5a3c17c55e1339d8ce48c53a44d296e96ad5d9b111cd72860128864db9",
+      "size": 354313
     },
     "Masx_Aurora_One.watchface.json": {
-      "sha256": "78bd51c33dcaa44f095492c59500992d6c7fc7666026b70e19352c2135c905cf",
-      "size": 176308
+      "sha256": "38ccb2908961fdec39f741ccab1ef0df657d76ecbde5198f624902d27a3777bf",
+      "size": 176332
     },
     "Masx_Aurora_One-watch.png": {
-      "sha256": "3a443551c0b406959dc9ed64004577debdad9a20aa81f27b257c98837b361a2c",
-      "size": 314320
+      "sha256": "b8370b3c639999d0f4ef6d970246dbb8cb8d2e070877f0b3c1b0818edf181f3a",
+      "size": 314301
     },
     "Masx_Aurora_One-watch-200.png": {
-      "sha256": "1e31c24bb85a88c858cb48e6d15fc425c4dcc7e01c30e2a965fcb2e3c69d14c6",
-      "size": 34360
+      "sha256": "e5636ef8f13cdf4bb44e7910317ec53cfae6856039a73153d348d03bc91c3c48",
+      "size": 34357
     },
     "Masx_Aurora_One-aod.png": {
       "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
       "size": 233065
     },
     "Masx_Aurora_One-watch-qr.png": {
-      "sha256": "a4954669b0073dd008b903ed96b68171c0092d97d3c613a2a6ceaf94d09fad10",
-      "size": 1308528
+      "sha256": "3dee8b2d6822bb4dff59ad02bf528137dfba157b61935e0a2876e990e23d40bb",
+      "size": 1308663
     }
   }
 }
