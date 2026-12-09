@@ -6,9 +6,9 @@
 
 ## Превью циферблата
 
-| Дневной · основной | AOD |
-| :--: | :--: |
-| ![Дневной · основной](Desktop-watch.png) | ![AOD](Desktop-aod.png) |
+| Дневной · основной | Ночной | AOD |
+| :--: | :--: | :--: |
+| ![Дневной · основной](Desktop-watch.png) | ![Ночной](Desktop-night.png) | ![AOD](Desktop-aod.png) |
 
 ## Зоны нажатия
 
@@ -17,7 +17,7 @@
 ![Зоны нажатия](Desktop-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-09T20:25:14.340Z
+- **Опубликовано:** 2026-12-09T21:28:08.213Z
 - **Установочный пакет:** [Desktop.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Desktop/Desktop.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Desktop/Desktop.zpk`
 
@@ -33,6 +33,7 @@
 - `device.zip` — содержимое для устройства (то же, что внутри пакета)
 - `project.zip` — полный проект Zepp OS
 - `Desktop-watch.png` — дневной, основной циферблат в полном качестве
+- `Desktop-night.png` — ночной циферблат в полном качестве
 - `Desktop-aod.png` — превью AOD в полном качестве
 - `Desktop-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `Desktop-watch-qr.png` — мокап часов с циферблатом и QR-кодом
