@@ -11,7 +11,7 @@
 | ![Дневной · основной](tissot-watch.png) | ![AOD](tissot-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-09T17:03:06.793Z
+- **Опубликовано:** 2026-12-09T17:24:38.944Z
 - **Установочный пакет:** [tissot.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/tissot/tissot.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/tissot/tissot.zpk`
 
