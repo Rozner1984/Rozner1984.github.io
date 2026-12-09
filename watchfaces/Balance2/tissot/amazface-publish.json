@@ -5,39 +5,39 @@
   "name": "тиссот",
   "slug": "tissot",
   "version": "1.0.0",
-  "publishedAt": "2026-12-09T17:24:38.944Z",
+  "publishedAt": "2026-12-09T17:26:44.770Z",
   "files": {
     "tissot.zpk": {
-      "sha256": "3377f378c9fe267eafe02df876b9a6e28eebd6d28b22d1e6ab3d1d46c8b3d30e",
-      "size": 95245
+      "sha256": "d9631cadee9e5db0b7b9f5ed33c95aeb54d81a58702b1273c7ca309b00bff0be",
+      "size": 95157
     },
     "device.zip": {
-      "sha256": "09d4d05cb87009875a671cbc14fc92f6fcd48662c14dcb3b1dff2c784a24962e",
-      "size": 153642
+      "sha256": "9753477da3d224f2c82ddb16967278b5e859c78cb657f382fa763d6d205b042f",
+      "size": 153381
     },
     "project.zip": {
-      "sha256": "e23bbacc7aef641d409aa4a598bfb4e5229154ed9af862284c8bacdf5708de93",
-      "size": 800926
+      "sha256": "038c582ed74b51b6a8836ed30d2d0e9acc1c3ff300f8c9f59ad6b5db92a8b120",
+      "size": 800902
     },
     "tissot.watchface.json": {
-      "sha256": "124da96e369387e63bc9c727587cd01dabc8f8f0fe9ac36d4d6d3261a38c4d51",
-      "size": 395695
+      "sha256": "d4087be4e119b7c484f49f167d014af1d8acaca0e27f552ac3198bad4d08df88",
+      "size": 395679
     },
     "tissot-watch.png": {
-      "sha256": "d98a29c2362ee7ed0506dc095aa51a1ed099831182109feb1ed1fd5a36e347c2",
-      "size": 549339
+      "sha256": "d8b3e3e7d91eb41183416472f50b2b7a3f8925fdddcff0e0f53f25dbc1f52b78",
+      "size": 549391
     },
     "tissot-watch-200.png": {
-      "sha256": "00dfc88079960c8cb94a7e1e27c6131822dc0b6f7699af5cfdba03c281d9e817",
-      "size": 45683
+      "sha256": "d5e5b2666014df191ab8fbe745a1eb6334dbc5bc4e7f768a875eacb2147be241",
+      "size": 45686
     },
     "tissot-aod.png": {
       "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
       "size": 293274
     },
     "tissot-watch-qr.png": {
-      "sha256": "ca91afe1595ce94e609cc996be0031446d61c4ee3fc4cde9dc9ba293602541fc",
-      "size": 1404787
+      "sha256": "42c68b60c2480ba2f43bde7ff6b6e7ad2bf3fc6bdf96cf15dc31c11440dbeeb7",
+      "size": 1404910
     }
   }
 }
