@@ -5,43 +5,43 @@
   "name": "f1 mens sport",
   "slug": "f1_mens_sport",
   "version": "1.0.0",
-  "publishedAt": "2026-12-09T15:24:13.828Z",
+  "publishedAt": "2026-12-09T16:20:25.723Z",
   "files": {
     "f1_mens_sport.zpk": {
-      "sha256": "9d176e9467961bccb61d3c819409808bbfcfa64b439803798447378fdbda5f92",
-      "size": 294160
+      "sha256": "0b81a57643191cc3f12b6a782d89a4f6475fbce09bd3823ee4275f06416f3ffc",
+      "size": 285338
     },
     "device.zip": {
-      "sha256": "51fa4c69abfe2b31a4bb8ce8f9060a62433f11a7ee2858afdd9dba39befa9b36",
-      "size": 331334
+      "sha256": "ba29e3b141f23837e3b0b96d21bd3d9e69da7efb8b31ea561585a4231a8579c9",
+      "size": 321455
     },
     "project.zip": {
-      "sha256": "822012d5b1a1288ce6bed8ddd8f9d94cba84900215b439b481e9d217542425de",
-      "size": 1052786
+      "sha256": "edf4227ec2135cc537a6d06c5632cc74a349b15cbd756f137fdcab6840d828df",
+      "size": 1039325
     },
     "f1_mens_sport.watchface.json": {
-      "sha256": "76ac54c4affab2b0503c2785090e9a30374c5f3b2d5b5181f798c03d718981f0",
-      "size": 1187239
+      "sha256": "bed3aaa6da64787487743ab40387bf422e79548ee728673c475f59227b79497c",
+      "size": 1196915
     },
     "f1_mens_sport-watch.png": {
-      "sha256": "0150d1668a43dd33db36be991a905ef72a3371d32eec7143c05d20db932fcaeb",
-      "size": 391223
+      "sha256": "8460ae011d05e84269c4f3200b427cf76c8e504e118f9db559c280e6818d6be9",
+      "size": 399687
     },
     "f1_mens_sport-watch-200.png": {
-      "sha256": "955aa959d07ab05368a8f3d754809bcb6345404848c025c069f163034bbb599f",
-      "size": 40920
+      "sha256": "0871fbefd34c8fd4af477980522faa818d5909bbc5b829069a97ca81d2d12f36",
+      "size": 41941
     },
     "f1_mens_sport-aod.png": {
       "sha256": "c9b8c830f85af28dc983a57bb3fd10cade90ac269b9a16eba6f34b7feaf80720",
       "size": 277102
     },
     "f1_mens_sport-tap-zones.png": {
-      "sha256": "21ec08bb5cf0f7ffe9bb5b9434a5a665bcdbf34c8298aeed7be9fd3834661304",
-      "size": 986418
+      "sha256": "b831758951040fd046dad2f5cab674d287ce062c9cfb2457f41c82d972fd9f70",
+      "size": 995016
     },
     "f1_mens_sport-watch-qr.png": {
-      "sha256": "a9a8a665d4b644f3bd0fd4c4f098f09a399944246393ba94d9707cea47844737",
-      "size": 1418887
+      "sha256": "af633af28b6d6dd29409d524e62d615ac74c79790a09675de97dbf03a6391f55",
+      "size": 1430994
     }
   }
 }
