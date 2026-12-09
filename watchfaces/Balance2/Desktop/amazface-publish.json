@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "2899528",
+  "name": "Desktop",
+  "slug": "Desktop",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-09T20:25:14.340Z",
+  "files": {
+    "Desktop.zpk": {
+      "sha256": "73952010ff287bf06ec2b63d92ec2f472032fc0ae35da4cfc134471c85820ba8",
+      "size": 320951
+    },
+    "device.zip": {
+      "sha256": "1ce77eb6dfde9641dc0b9500152226a861792188ac2f9b85f4885a49ea61fe82",
+      "size": 328105
+    },
+    "project.zip": {
+      "sha256": "f58df56d01bfef581410b6c7bc8a9e833c3ce4edac1ac18cf3a9702adea45768",
+      "size": 1413628
+    },
+    "Desktop.watchface.json": {
+      "sha256": "cf652434d331e950322d8c2cd59e56daaa4ac1908b1d0bbaa8e688852c682d16",
+      "size": 715185
+    },
+    "Desktop-watch.png": {
+      "sha256": "1e6e2630fca0088831b116809b7a80b3cea69d735a19a249e0887da64a7ef415",
+      "size": 549181
+    },
+    "Desktop-watch-200.png": {
+      "sha256": "3d4f8f4db9a645d6a2f68aa440537662781c16ea9fb2e2c6d06f31f74f395b9f",
+      "size": 51584
+    },
+    "Desktop-aod.png": {
+      "sha256": "8bf1f79c6ccccf8d151966e6011f06215059eb1d123a33a8edb1cb73f0a8c188",
+      "size": 233065
+    },
+    "Desktop-tap-zones.png": {
+      "sha256": "3cbc527f4b619fdaef55ef8a31599eebdaf4414437af273aad92a23527e13205",
+      "size": 1099763
+    },
+    "Desktop-watch-qr.png": {
+      "sha256": "d45c3de382b6b5c09cb7768c85d7cc10c5d2616f767a6d57589c7686a9ca8f6f",
+      "size": 1613491
+    }
+  }
+}
