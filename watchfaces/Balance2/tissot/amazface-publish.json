@@ -5,39 +5,39 @@
   "name": "тиссот",
   "slug": "tissot",
   "version": "1.0.0",
-  "publishedAt": "2026-12-09T17:03:06.793Z",
+  "publishedAt": "2026-12-09T17:24:38.944Z",
   "files": {
     "tissot.zpk": {
-      "sha256": "960d2d4dde58b0d133b1ab48a82960c7c5ceecaa6157644e19c77bb1b839b61a",
-      "size": 242420
+      "sha256": "3377f378c9fe267eafe02df876b9a6e28eebd6d28b22d1e6ab3d1d46c8b3d30e",
+      "size": 95245
     },
     "device.zip": {
-      "sha256": "c43a31487f7b96a18b97734d2bde74843ab574f63fb699c612f821f6fc030cce",
-      "size": 242557
+      "sha256": "09d4d05cb87009875a671cbc14fc92f6fcd48662c14dcb3b1dff2c784a24962e",
+      "size": 153642
     },
     "project.zip": {
-      "sha256": "bbe6a939c0a94cddb678dd229ede242f956d4b07629fd33587d0fd5eff8f30b0",
-      "size": 1302130
+      "sha256": "e23bbacc7aef641d409aa4a598bfb4e5229154ed9af862284c8bacdf5708de93",
+      "size": 800926
     },
     "tissot.watchface.json": {
-      "sha256": "d596e0e01aecd8a31c679d280ac02fad5f35be3af2f34af7f820c910eff0776b",
-      "size": 629339
+      "sha256": "124da96e369387e63bc9c727587cd01dabc8f8f0fe9ac36d4d6d3261a38c4d51",
+      "size": 395695
     },
     "tissot-watch.png": {
-      "sha256": "a493d9ff8c65a33ac1f8e93988a40f3034350426d9710920547fe9071b4e538d",
-      "size": 727794
+      "sha256": "d98a29c2362ee7ed0506dc095aa51a1ed099831182109feb1ed1fd5a36e347c2",
+      "size": 549339
     },
     "tissot-watch-200.png": {
-      "sha256": "981e46830bb979b7cae9d3b43e25348414a4783546160b71220547ea617a3083",
-      "size": 52295
+      "sha256": "00dfc88079960c8cb94a7e1e27c6131822dc0b6f7699af5cfdba03c281d9e817",
+      "size": 45683
     },
     "tissot-aod.png": {
       "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
       "size": 293274
     },
     "tissot-watch-qr.png": {
-      "sha256": "7b18a04f819e07cce4fe8e529a1873f39cf15a1781ce8f84557f906a15b12c61",
-      "size": 1580638
+      "sha256": "ca91afe1595ce94e609cc996be0031446d61c4ee3fc4cde9dc9ba293602541fc",
+      "size": 1404787
     }
   }
 }
