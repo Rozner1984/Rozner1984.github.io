@@ -5,47 +5,47 @@
   "name": "Desktop",
   "slug": "Desktop",
   "version": "1.0.0",
-  "publishedAt": "2026-12-09T21:28:08.213Z",
+  "publishedAt": "2026-12-09T21:31:31.373Z",
   "files": {
     "Desktop.zpk": {
-      "sha256": "910d5b7fc7e583d6cd4b488d7ca16ca3f5cacc1c180824a81b0849e1a56c7db0",
-      "size": 426282
+      "sha256": "73d8bb844a9851bc546b9515ba96384fa4eaaf8d3351995f760e808ed71ba319",
+      "size": 425700
     },
     "device.zip": {
-      "sha256": "8598423bb74a2b174c53d418c576137dabb9922be397f3a11ea0a1b0a89764d6",
-      "size": 436689
+      "sha256": "279bb6b6f59de384f3d98a0fbb0c178a0b774f1ba15e0ec5acf3041bbb217edf",
+      "size": 436281
     },
     "project.zip": {
-      "sha256": "2f1915336bb7020eda55d984e3381d7919c22e0172f9a436e08b7be3f9e21716",
-      "size": 1838314
+      "sha256": "6fb0fc386e3e6fd6ee21dc66bf7991580a331e2dfe815c33bb983f8d897f770f",
+      "size": 1779075
     },
     "Desktop.watchface.json": {
-      "sha256": "e2f3f27b433aefe3e2615464a5cb038c779414f21f44d91189398ac3d347d1ac",
-      "size": 1168325
+      "sha256": "3f2b1f65bf1837d224c059243134114bcaa5f239dd14c4f70a2e972b28b3f1d5",
+      "size": 1153799
     },
     "Desktop-watch.png": {
-      "sha256": "7de5b7064697ec08f6516ed70d0ed1c2843e7f8fd21742b2c0e73d00b2b2ba52",
-      "size": 572155
+      "sha256": "57578988320d0ef1c9d79b277aede013c5135dc564b3f64a9b6da1529978b3ba",
+      "size": 570424
     },
     "Desktop-watch-200.png": {
-      "sha256": "4f4bb0e8f9ac20bf6fc7449842658eafb1ce8ea1097713876e6fcdbf8b06e733",
-      "size": 51071
+      "sha256": "8d5d614b8b6730a0f636a542d6a00bda844f7b4fed98c4542394db7391688955",
+      "size": 50894
     },
     "Desktop-night.png": {
-      "sha256": "e7a70005974b6c1028c5121df8d8550c1cb7f917586fa4170e6bcfd060b4134f",
-      "size": 546639
+      "sha256": "272645d42d89e88dcae268d0c5e77681687358b5b9550511ade99537c6f2ed88",
+      "size": 545344
     },
     "Desktop-aod.png": {
-      "sha256": "c91d52858fe7fa8aaaa5a285c18d9b795f7b4b2354d3bb0dc0fe98e062ca2a48",
-      "size": 262499
+      "sha256": "0e23ff85968b4c3891c295c605ec9989224568d77f4843605f45ac4bf131066a",
+      "size": 264335
     },
     "Desktop-tap-zones.png": {
-      "sha256": "74ecb80a2bd69da99afdfd1f40cdd0f51166c13afb4eea2a289aa8d117efc2b9",
-      "size": 1133464
+      "sha256": "a112c809fd47d74e8492983866609d60e37998700a53827c6d14d3685fbf252a",
+      "size": 1132081
     },
     "Desktop-watch-qr.png": {
-      "sha256": "f75741d1711b848777cf32395fd526b3ff14b5f9e79ab93c4db794a45bcae9ad",
-      "size": 1643478
+      "sha256": "da7e8a467c61e05e2c9ff82206188e29ada4d4e11e85fefb5544cb7f8da90f8f",
+      "size": 1639745
     }
   }
 }
