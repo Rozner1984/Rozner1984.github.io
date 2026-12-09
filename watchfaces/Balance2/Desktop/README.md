@@ -17,7 +17,7 @@
 ![Зоны нажатия](Desktop-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-09T21:42:24.069Z
+- **Опубликовано:** 2026-12-09T21:51:51.504Z
 - **Установочный пакет:** [Desktop.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Desktop/Desktop.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Desktop/Desktop.zpk`
 
