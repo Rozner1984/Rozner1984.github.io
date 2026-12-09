@@ -17,7 +17,7 @@
 ![Зоны нажатия](f1_mens_sport-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-09T16:20:25.723Z
+- **Опубликовано:** 2026-12-09T16:23:38.145Z
 - **Установочный пакет:** [f1_mens_sport.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/f1_mens_sport/f1_mens_sport.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/f1_mens_sport/f1_mens_sport.zpk`
 
