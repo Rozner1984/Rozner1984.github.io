@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "9922929",
+  "name": "тиссот",
+  "slug": "tissot",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-09T17:00:34.228Z",
+  "files": {
+    "tissot.zpk": {
+      "sha256": "f91c7b16c62d7bd2a66a42ad9a78e9606956a8b46b87fef350badbe75a243781",
+      "size": 241470
+    },
+    "device.zip": {
+      "sha256": "799414a5040626ab64258afa88731af3b7325bf8961baacd9aa2793ce0fff574",
+      "size": 241606
+    },
+    "project.zip": {
+      "sha256": "1cece92687876c5de8ecae207969597a63d9267a7694df7af6e5c7008b9dcc5f",
+      "size": 1302202
+    },
+    "tissot.watchface.json": {
+      "sha256": "f2d83a5c3e3b29ea5fbe508749fad32f449518bf41168b563fdef25b3acad4d6",
+      "size": 629303
+    },
+    "tissot-watch.png": {
+      "sha256": "fec7bff5f8a0489302e3ccd3dc78a0a292c383d81d84092e6a3a34c39145bf32",
+      "size": 727568
+    },
+    "tissot-watch-200.png": {
+      "sha256": "bb8a19d9840fcbfe2824d43539c1b9045d299bacc67294d6583841f2027bf78d",
+      "size": 52282
+    },
+    "tissot-aod.png": {
+      "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
+      "size": 293274
+    },
+    "tissot-watch-qr.png": {
+      "sha256": "9fdb75bc88e33e0e6b15de7e4de921e67681d2057cd804b33e19ff703f9f25f6",
+      "size": 1580724
+    }
+  }
+}
