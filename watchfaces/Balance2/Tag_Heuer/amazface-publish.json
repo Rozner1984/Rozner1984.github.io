@@ -5,39 +5,39 @@
   "name": "Tag Heuer",
   "slug": "Tag_Heuer",
   "version": "1.0.0",
-  "publishedAt": "2026-12-10T13:56:30.082Z",
+  "publishedAt": "2026-12-10T14:01:22.942Z",
   "files": {
     "Tag_Heuer.zpk": {
-      "sha256": "e19016610eaf441ab6eaa05c249267c6d251a1972e4580ce2de127d9c05bb503",
-      "size": 201100
+      "sha256": "1c35db0eb8f82243e151fae06eb34ce3aa61a56be03983b81488772f57c1969f",
+      "size": 200848
     },
     "device.zip": {
-      "sha256": "f9a9b63b9674eded0264880cfb9cc67a1a896986eee8c15dfb45b26a393a9cb5",
-      "size": 201135
+      "sha256": "e50f3bac4e02be8bce41c432ba6981c5cb7a104b5ec4e9aaba2140832f7e4284",
+      "size": 200891
     },
     "project.zip": {
-      "sha256": "1583c278dda4bebc395cb69f00af466c46a0d16e546aaf572c47b167e281abd5",
-      "size": 827809
+      "sha256": "b038f0b85cd9f623cdb2a91823109992255e8d387e9c98fb01ea56e7af1291f9",
+      "size": 827965
     },
     "Tag_Heuer.watchface.json": {
-      "sha256": "f78af579037efa346a6f6ef17b316630035497a7ea55659cea8d43c2eb011f18",
-      "size": 392316
+      "sha256": "6b500bd9888e46a61c73aa2eda6e02047953d0654ced65793a5728d466702dda",
+      "size": 392132
     },
     "Tag_Heuer-watch.png": {
-      "sha256": "5dafff668dccc14cce0563141b72a4eab8e80d15228aa24124d94d2555100b5b",
-      "size": 554504
+      "sha256": "0ee29744d64a26812b18b1421984527d7a4e6fb919970285c641e6ff062c9161",
+      "size": 554086
     },
     "Tag_Heuer-watch-200.png": {
-      "sha256": "42f49fd96b816515d27fb7c73c0a2592e97102154af3b24f1ced158ad05cb7dd",
-      "size": 41928
+      "sha256": "b7b978ac7687ec6bf2b977b670d26be8da2abad40bf217775db0cb6e1c12fd82",
+      "size": 41907
     },
     "Tag_Heuer-aod.png": {
       "sha256": "75263f139bf3a5deca39b56a098efc882e29880595ddfbc32e3a110b7101f35e",
       "size": 315730
     },
     "Tag_Heuer-watch-qr.png": {
-      "sha256": "93ae4fc2138e9b11ede325ca017f3ee797101c2e0c2d89e08585e05a12bb8d18",
-      "size": 1418116
+      "sha256": "5b53463667134d27c96ba43a58eeedbb02cfe430b20708a6d2643f437f3d393a",
+      "size": 1416698
     }
   }
 }
