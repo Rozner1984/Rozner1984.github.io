@@ -11,7 +11,7 @@
 | ![Дневной · основной](Tag_Heuer-watch.png) | ![AOD](Tag_Heuer-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-10T14:17:13.814Z
+- **Опубликовано:** 2026-12-10T14:22:24.478Z
 - **Установочный пакет:** [Tag_Heuer.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Tag_Heuer/Tag_Heuer.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/Tag_Heuer/Tag_Heuer.zpk`
 
