@@ -17,7 +17,7 @@
 ![Зоны нажатия](komandir_v2-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-10T10:27:38.240Z
+- **Опубликовано:** 2026-12-10T10:31:50.428Z
 - **Установочный пакет:** [komandir_v2.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/komandir_v2/komandir_v2.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/komandir_v2/komandir_v2.zpk`
 
