@@ -1,0 +1,43 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "8771629",
+  "name": "enzo",
+  "slug": "enzo",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-10T19:46:33.998Z",
+  "files": {
+    "enzo.zpk": {
+      "sha256": "c5f8cde096863fc6a27ffe143d871716410cc926f1e4311a70515fc1306b9111",
+      "size": 225308
+    },
+    "device.zip": {
+      "sha256": "12aff19b0d0123672a89e698f7cc5ca8703724a5e135509b07d4f13237847f78",
+      "size": 225375
+    },
+    "project.zip": {
+      "sha256": "19da939258cd76ac2326d4d179456238856ec415e685ce80ea24ebf641222d36",
+      "size": 1024753
+    },
+    "enzo.watchface.json": {
+      "sha256": "7a1adb1a3b7298f977dfe8d0361511af2d3c35f7cf2991706bec14833ef88a9a",
+      "size": 660114
+    },
+    "enzo-watch.png": {
+      "sha256": "cda5c9e45ae50582ca315b6d8d0ad7155827749921014efd865a4809c407a13b",
+      "size": 621076
+    },
+    "enzo-watch-200.png": {
+      "sha256": "95d924981c957d848825ff1ae78e134137940ec83fb86d8e0a90f7f3d4ee35f5",
+      "size": 47553
+    },
+    "enzo-aod.png": {
+      "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
+      "size": 293274
+    },
+    "enzo-watch-qr.png": {
+      "sha256": "eb3d5aec3f163a5d8ae7de09b1c90640dc9e3f9c19b2cf80c863aa1f12dcb2e4",
+      "size": 1487950
+    }
+  }
+}
