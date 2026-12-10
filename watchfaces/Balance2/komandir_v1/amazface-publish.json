@@ -1,0 +1,51 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "2899528",
+  "name": "komandir v1",
+  "slug": "komandir_v1",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-10T07:15:59.424Z",
+  "files": {
+    "komandir_v1.zpk": {
+      "sha256": "3ce18f0ac754d9364ab95f8b7641041e13bf85ec9010a70da73b2c4d828d920f",
+      "size": 413021
+    },
+    "device.zip": {
+      "sha256": "461e5bbc84935439c96f6ee16f88dc50e9e3daa9304720c5345af81f6469db00",
+      "size": 423803
+    },
+    "project.zip": {
+      "sha256": "47657530816f53a243daa3e1985a5dc08e2fa2f679124e71c8d5cef1f754aeeb",
+      "size": 1771041
+    },
+    "komandir_v1.watchface.json": {
+      "sha256": "e14cb1a2a655cefa696fa142e542662aff3e92ff5329664283e1d5e8a58d3c19",
+      "size": 1202872
+    },
+    "komandir_v1-watch.png": {
+      "sha256": "f20b31e75875bd31f68bc42db909dcd5bf5e2bbc89cbe52c5a2dda1d4a556fd7",
+      "size": 562066
+    },
+    "komandir_v1-watch-200.png": {
+      "sha256": "a6003bb1eb780778590434554b7129e4ac63d848a21804d6457a5c041b84101f",
+      "size": 49545
+    },
+    "komandir_v1-night.png": {
+      "sha256": "5ccd6fc8a4c63b5c8fc91c9416c0b76519614e92648501417c3c8f2289831a18",
+      "size": 535768
+    },
+    "komandir_v1-aod.png": {
+      "sha256": "9e15d4df42193e9b58e3ea77980e3718a23c2a9f071ad43fd0a3f6bc687fec67",
+      "size": 260456
+    },
+    "komandir_v1-tap-zones.png": {
+      "sha256": "514870aa24467c3971073faecdccc38d15a0652368e7dcb4557b3e9ac849f4e3",
+      "size": 1123227
+    },
+    "komandir_v1-watch-qr.png": {
+      "sha256": "d0e214ee2981ab4e3f8879a6458378ee9848fdcbceb38e8cc7a93e192f4375a0",
+      "size": 1623709
+    }
+  }
+}
