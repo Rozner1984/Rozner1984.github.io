@@ -1,0 +1,47 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "4811775",
+  "name": "hazard USA",
+  "slug": "hazard_USA",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-12T19:16:03.640Z",
+  "files": {
+    "hazard_USA.zpk": {
+      "sha256": "e77e4123c69a92dc699d6b3c867786ed155d0a47e911f0b7fc6049539c3ce2af",
+      "size": 212886
+    },
+    "device.zip": {
+      "sha256": "f0d871ba819d944a07ffcbdd70500920d70ed57c4cf26730984ff9ef09b02a31",
+      "size": 243849
+    },
+    "project.zip": {
+      "sha256": "73d5bcc4eaba6c1bc50ff27f6dd0cb076b92de091704295333aa91bc4ef2ccff",
+      "size": 1200744
+    },
+    "hazard_USA.watchface.json": {
+      "sha256": "eba516149c218cab9e9f66ba07391f51eae6c5ed19ddc2a7fe7f9cdc07772671",
+      "size": 914869
+    },
+    "hazard_USA-watch.png": {
+      "sha256": "4398af347e3afe3fcfa454abf10d54868ab6dda0adc2f8a0f248eca00e5f162a",
+      "size": 597849
+    },
+    "hazard_USA-watch-200.png": {
+      "sha256": "444ecd533ce519c4af4a943b7f4553a46c3a79c0dd6278ce32a048f6b1df241d",
+      "size": 46790
+    },
+    "hazard_USA-aod.png": {
+      "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
+      "size": 293274
+    },
+    "hazard_USA-watch.gif": {
+      "sha256": "8ea1d75449dc67dc95c0ac8365e818b11319d11055ec612dd9d42b3634f4bd8c",
+      "size": 114685
+    },
+    "hazard_USA-watch-qr.png": {
+      "sha256": "efaabe022d34c677aefc4c7bae3815c6a3a393b9bee05009c65860f44c37ba45",
+      "size": 1450564
+    }
+  }
+}
