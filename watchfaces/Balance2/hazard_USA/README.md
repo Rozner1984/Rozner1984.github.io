@@ -2,18 +2,16 @@
 
 Циферблат для Amazfit Balance 2 (Zepp OS), создан в редакторе AmazFace.
 
-![Анимация циферблата](hazard_USA-watch.gif)
-
 ![Часы с циферблатом и QR-кодом для установки](hazard_USA-watch-qr.png)
 
 ## Превью циферблата
 
-| Дневной · основной | AOD |
-| :--: | :--: |
-| ![Дневной · основной](hazard_USA-watch.png) | ![AOD](hazard_USA-aod.png) |
+| Дневной · основной | Ночной | AOD |
+| :--: | :--: | :--: |
+| ![Дневной · основной](hazard_USA-watch.png) | ![Ночной](hazard_USA-night.png) | ![AOD](hazard_USA-aod.png) |
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-12T19:16:03.640Z
+- **Опубликовано:** 2026-12-12T21:16:43.157Z
 - **Установочный пакет:** [hazard_USA.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/hazard_USA/hazard_USA.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/hazard_USA/hazard_USA.zpk`
 
@@ -29,9 +27,9 @@
 - `device.zip` — содержимое для устройства (то же, что внутри пакета)
 - `project.zip` — полный проект Zepp OS
 - `hazard_USA-watch.png` — дневной, основной циферблат в полном качестве
+- `hazard_USA-night.png` — ночной циферблат в полном качестве
 - `hazard_USA-aod.png` — превью AOD в полном качестве
 - `hazard_USA-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `hazard_USA-watch-qr.png` — мокап часов с циферблатом и QR-кодом
-- `hazard_USA-watch.gif` — анимированное превью циферблата (GIF)
 - `hazard_USA.watchface.json` — исходник циферблата для редактора AmazFace («Открыть»)
 - `amazface-publish.json` — служебный файл AmazFace: защищает папку от случайной перезаписи другим проектом
