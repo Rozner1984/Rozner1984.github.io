@@ -17,7 +17,7 @@
 ![Зоны нажатия](hazard_USA-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-13T08:39:18.422Z
+- **Опубликовано:** 2026-12-13T08:59:58.719Z
 - **Установочный пакет:** [hazard_USA.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/hazard_USA/hazard_USA.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/hazard_USA/hazard_USA.zpk`
 
