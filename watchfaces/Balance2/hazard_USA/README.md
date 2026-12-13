@@ -6,9 +6,9 @@
 
 ## Превью циферблата
 
-| Дневной · основной | AOD |
-| :--: | :--: |
-| ![Дневной · основной](hazard_USA-watch.png) | ![AOD](hazard_USA-aod.png) |
+| Дневной · основной | Ночной | AOD |
+| :--: | :--: | :--: |
+| ![Дневной · основной](hazard_USA-watch.png) | ![Ночной](hazard_USA-night.png) | ![AOD](hazard_USA-aod.png) |
 
 ## Зоны нажатия
 
@@ -17,7 +17,7 @@
 ![Зоны нажатия](hazard_USA-tap-zones.png)
 
 - **Версия:** 1.0.0
-- **Опубликовано:** 2026-12-13T08:59:58.719Z
+- **Опубликовано:** 2026-12-13T09:27:02.743Z
 - **Установочный пакет:** [hazard_USA.zpk](https://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/hazard_USA/hazard_USA.zpk)
 - **Ссылка для QR (zpkd1://):** `zpkd1://raw.githubusercontent.com/Rozner1984/Rozner1984.github.io/main/watchfaces/Balance2/hazard_USA/hazard_USA.zpk`
 
@@ -33,6 +33,7 @@
 - `device.zip` — содержимое для устройства (то же, что внутри пакета)
 - `project.zip` — полный проект Zepp OS
 - `hazard_USA-watch.png` — дневной, основной циферблат в полном качестве
+- `hazard_USA-night.png` — ночной циферблат в полном качестве
 - `hazard_USA-aod.png` — превью AOD в полном качестве
 - `hazard_USA-watch-200.png` — уменьшенный дневной мокап высотой 200 px
 - `hazard_USA-watch-qr.png` — мокап часов с циферблатом и QR-кодом
