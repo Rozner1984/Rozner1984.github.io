@@ -5,47 +5,43 @@
   "name": "hazard USA",
   "slug": "hazard_USA",
   "version": "1.0.0",
-  "publishedAt": "2026-12-13T06:10:11.744Z",
+  "publishedAt": "2026-12-13T08:39:18.422Z",
   "files": {
     "hazard_USA.zpk": {
-      "sha256": "70e49c522e8ebb5a8daf80cc8a7d3644284cb257e448bd9d16e74c5c3b9b3562",
-      "size": 254550
+      "sha256": "079b44304adfcaadc166105aff69739a7de0bc43692b30641d60b5ed1861336c",
+      "size": 247093
     },
     "device.zip": {
-      "sha256": "a78ad2c3a3d30d6e85dabd2077940ed66341ad87e4a22e566413eb0a27ec2d2d",
-      "size": 255141
+      "sha256": "7bf6aca295b3e49ee6d3cfc41e47e4c70a87ed4dc07588a30249113d96132228",
+      "size": 247797
     },
     "project.zip": {
-      "sha256": "109d7de3b2d81987acf6c2beba5a4e8e76b72bb2235842102af683562cdba631",
-      "size": 1208629
+      "sha256": "a64b8b7a8b8a75b22ec6525ffb172dcff45597eee2d8eb55a3b795a2c18c5a85",
+      "size": 1164795
     },
     "hazard_USA.watchface.json": {
-      "sha256": "5440f247a5929ccc55037695bc7b63e6f2bc1f122630b5d2ac4bf79d3b71cff5",
-      "size": 844238
+      "sha256": "b5c338593ca8d9891cc1a06d36a23eb4b4ff4ca68defd50823d3dd9a48a5201d",
+      "size": 672191
     },
     "hazard_USA-watch.png": {
-      "sha256": "c40183e2d67141cd116ca9f2ca1c6cf7089995ad70bdb175236fb2ebf0499d65",
-      "size": 618631
+      "sha256": "eee80666dabd0ed28b1e8b263697fc0b177006df8426f4cc4f9ba6c67328d3ad",
+      "size": 624104
     },
     "hazard_USA-watch-200.png": {
-      "sha256": "f3608d4112ae88812e6433c514f0389e3d8343fa84ad941ef708df86d2757085",
-      "size": 46177
-    },
-    "hazard_USA-night.png": {
-      "sha256": "6036a52330025adcad3b675937eae7e38e968f699e321f47abd9a59c8c299c0c",
-      "size": 627639
+      "sha256": "ae3200ba2cd37816ddc04e7bc497908a085162c59e88eed0ce26b6722af0a20c",
+      "size": 46296
     },
     "hazard_USA-aod.png": {
       "sha256": "f9550b81c78f854ffc75eee3fb90d873aff09bd308cf7282cf14d0db05a138e5",
       "size": 293274
     },
     "hazard_USA-tap-zones.png": {
-      "sha256": "0efcb9e7ac98dede3540be93b2548b1da72330a335c92a985294c0b856afcc6c",
-      "size": 1238083
+      "sha256": "ee7e787ca5ce532bf9609615880d3a7beaef3d2a70f698d9c47ff08bd2c72ba9",
+      "size": 1274240
     },
     "hazard_USA-watch-qr.png": {
-      "sha256": "34c36fef2df1d7192905632d4724375abb867f3e1b0c3fdf275a26113fe540a8",
-      "size": 1476278
+      "sha256": "cf8b5521ce463f99061a30928f3a10696c552c786b4b86b01a3fcd2311ed20e9",
+      "size": 1483715
     }
   }
 }
