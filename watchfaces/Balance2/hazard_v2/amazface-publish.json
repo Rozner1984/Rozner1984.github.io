@@ -1,0 +1,51 @@
+{
+  "generator": "AmazFace",
+  "schema": 1,
+  "appId": "4811775",
+  "name": "hazard v2",
+  "slug": "hazard_v2",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-14T05:39:49.722Z",
+  "files": {
+    "hazard_v2.zpk": {
+      "sha256": "554d8b86d28aae2e012e57729c005e65fd79c69f5f8c9df8890ccb7dc8355ccc",
+      "size": 300239
+    },
+    "device.zip": {
+      "sha256": "44a551bf019dc114c7f3b80ea814d58b12dd3e906ccfe3b6afdf7eca303ecb60",
+      "size": 331893
+    },
+    "project.zip": {
+      "sha256": "47a66fbf5889890edc340f92641a0ca13ebaa52610c0ebef523c80bfaa925c4a",
+      "size": 1281064
+    },
+    "hazard_v2.watchface.json": {
+      "sha256": "656d8339f6df2451cd9e6928e2b5a660b401a4af741c9fc30fe8ae1f1788c29a",
+      "size": 951710
+    },
+    "hazard_v2-watch.png": {
+      "sha256": "b026698655b93cd4e63d7354ea15ee222ccfa76c5cbeaedeeeb4ed6173c67103",
+      "size": 419435
+    },
+    "hazard_v2-watch-200.png": {
+      "sha256": "c1c87f114dfaec6111f33befcb7474ccce41559aaad3540199d48dcf2eadb1b6",
+      "size": 42849
+    },
+    "hazard_v2-night.png": {
+      "sha256": "ac9ecbf3f2f03418578ff0c2d19612c1878a0176b78dbfc3bb2930586ba403b1",
+      "size": 539499
+    },
+    "hazard_v2-aod.png": {
+      "sha256": "ca1ff871e11ffbc6519b49a72f9fcff2a947fdd04eb57b8bd97efabe5ad96d2d",
+      "size": 295020
+    },
+    "hazard_v2-tap-zones.png": {
+      "sha256": "6fd5ea784e5f0636f16687a7f6a2a8c2cd255900a0b0b8416363769debdad31a",
+      "size": 1010501
+    },
+    "hazard_v2-watch-qr.png": {
+      "sha256": "24248824e0762a2bf0433aa52b5a9825325c5d289073df4c5b01beccf9d2ed08",
+      "size": 1443952
+    }
+  }
+}
